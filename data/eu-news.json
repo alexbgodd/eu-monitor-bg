@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 15:36",
+  "updated": "2026-11-29 18:04",
   "count": 52,
   "items": [
     {
@@ -14,11 +14,38 @@
     {
       "title": "EU earthquake: Brussels weighs postponing €30B NextGenerationEU debt payments amid crisis - Bankingnews",
       "desc": "EU earthquake: Brussels weighs postponing €30B NextGenerationEU debt payments amid crisis Bankingnews",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQWdUeV96bk43ai1pMVU5Q1c4bG1teDd5S1hFRkdOd1RGUEFEZW1CNFR1azExRkhwM0YzckxfNzlPcEJsczVKeno5UjNKNVh5Qm8xWkpzRTNxLW1nX1JaTmRzeEV3LWlMcEdKLWlWa29jYXpGUUtvZnNHUl9rblZBVGlVQWNjT3VSSmJYZV9CTk5yNkdQNG12VWwxV0o0Yk13c1hIeGx6QXdtblF4cWZLS2lJajBadGQ2Q2hNeUNhMndXY2ZuTTZwdHVfTmNmOXJQUUljV0doVnBEWXlMd2dUYjg4UC1Xd1VJT3E5WS1panhXU00?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQUZxaThqSkNIQnk3STlTRVlBSkdlVXMxc0RlSnZiaEg0Rm1hSU9UVEt0bHZwV0t1cjZDVkNlTW5fZjk2X1BYaUI3dEN6VXRtSkxsbVZsSDh1QVFiRHE1eWZoZkdPenJpRVcxQzlyN2l5WkJ3dG9QSlBZa0dkN2pnZ0Nha0JLX2ttbWt3bWkxSXhuUEhpcl9acEFyelZ4VjltZ1hxS1lhcERBZm1RaEV2eDVsdE5xcGtzckdPbGE0S0s0MlZTbS1LLVZpQzROTFZMcTR5Tg?oc=5",
       "date": "2026-11-29",
       "source": "Google News EN",
       "lang": "en",
       "topic": "eu"
+    },
+    {
+      "title": "Без ток: 132 населени места в областите Пловдив, Хасково, Смолян и Пазарджик остават изцяло или частично без захранване",
+      "desc": "Въпреки услиията да бъде възстановено електрозахранването в Южна България, 132 населени места в областите Пловдив, Хасково, Смолян и Пазарджик ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Bez-tok-132-naseleni-mesta-v-oblastite-Plovdiv-Haskovo-Smolyan-i-Pazardzhik-ostavat-izcyalo-ili-chastichno-bez-zahranvane-3064243",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общини"
+    },
+    {
+      "title": "\"Бедствено положение\" на \"Петрохан\": Пътуващи съобщават за поне час чакане в тапи",
+      "desc": "Непочистено трасе, неподготвени шофьори, тежки зимни условия и образували се тапи - така изглежда обстановката на прохода \"Петрохан\". ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Bedstveno-polozhenie-na-Petrohan-Putuvashti-suobshtavat-za-pone-chas-chakane-v-tapi-3064196",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "НИМХ обяви седмичната прогноза: До -18° във вторник, сняг, виелици и леден студ сковават страната",
+      "desc": "През следващото денонощие времето в страната ще се задържи предимно облачно. Валежи от сняг ще има главно в планинските райони. По-интензивни ще са ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/NIMH-obyavi-sedmichnata-prognoza-Do-18-vuv-vtornik-snyag-vielici-i-leden-stud-skovavat-stranata-3064168",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "туризъм"
     },
     {
       "title": "Георг Георгиев: Само едно място днес беше по-зле от улиците на София и това беше летището",
@@ -264,31 +291,58 @@
       "topic": "общи"
     },
     {
-      "title": "\"Спартан\" прибра у нас двама ранени фенове от Марсилия",
-      "desc": "Военнотранспортният самолет \"Спартан“ прибра в България двама пострадали фенове на Левски след жестокия инцидент във Франция на мача с ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Spartan-pribra-u-nas-dvama-raneni-fenove-ot-Marsiliya-3063806",
+      "title": "Възстановиха тока във всички села в община Габрово",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438104-vazstanoviha-toka-vav-vsichki-sela-v-obshtina-gabrovo",
       "date": "2026-11-29",
-      "source": "Focus News",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общини"
+    },
+    {
+      "title": "\"Над 6 часа чакаме да излетим\": Зимата създаде проблеми на летището в София",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438100-nad-6-chasa-chakame-da-izletim-zimata-sazdade-problemi-na-letishteto-v-sofiya",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
       "lang": "bg",
       "topic": "общи"
     },
     {
-      "title": "Тир катастрофира на АМ \"Тракия\" и блокира движението към София",
-      "desc": "Тир е катастрофирал на АМ \"Тракия\" в посока София. За това съобщават българи в социалните мрежи. Камионът пречи на движението към ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Tir-katastrofira-na-AM-Trakiya-i-blokira-dvizhenieto-kum-Sofiya-3063785",
+      "title": "Аварията в ТЕЦ \"София\": Кога ще бъде възстановено топлоподаването?",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438099-avariyata-v-tets-sofiya-koga-shte-bade-vazstanoveno-toplopodavaneto",
       "date": "2026-11-29",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "АПИ: Обстановката в България е усложена, 1062 машини са на терен от 06:00 часа!",
-      "desc": "В по-голямата част от страната вали сняг, а на места има силен вятър, снегонавявания и намалена видимост. Температурите са предимно отрицателни, ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/API-Obstanovkata-v-Bulgariya-e-uslozhena-1062-mashini-sa-na-teren-ot-06-00-chasa-3063780",
-      "date": "2026-11-29",
-      "source": "Focus News",
+      "source": "BG ON AIR",
       "lang": "bg",
       "topic": "общи"
+    },
+    {
+      "title": "\"Няма как да опиша какво почувствах\": Граничният полицай и баща за сблъсъка с автокрадец",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438097-nyama-kak-da-opisha-kakvo-pochuvstvah-granichniyat-politsay-i-bashta-za-sblasaka-s-avtokradets",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Леден понеделник с жълт код за студ в цялата страна и оранжев за Бургас",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438095-leden-ponedelnik-s-zhalt-kod-za-stud-v-tsyalata-strana-i-oranzhev-za-burgas",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Кметът на Земен излезе на терен да разчиства снега след отказ на фирма",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438093-kmetat-na-zemen-izleze-na-teren-da-razchistva-snega-sled-otkaz-na-firma",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "бизнес"
     },
     {
       "title": "МВнР предупреди за проблеми с полетите в 6 европейски държави заради снега",
@@ -321,60 +375,6 @@
       "title": "Двама китайски моряци са на борда на \"Кайрос\", собственикът има 30 дни да го изтегли",
       "desc": "",
       "url": "https://www.bgonair.bg/a/2-bulgaria/438081-dvama-kitayski-moryatsi-sa-na-borda-na-kayros-sobstvenikat-ima-30-dni-da-go-iztegli",
-      "date": "2026-11-29",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Стабилно е състоянието на пострадалите българи в Марсилия",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438078-stabilno-e-sastoyanieto-na-postradalite-balgari-v-marsiliya",
-      "date": "2026-11-29",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Влак с над 200 пътници беше блокиран часове на гара Елисейна заради паднали дървета",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438077-vlak-s-nad-200-patnitsi-beshe-blokiran-chasove-na-gara-eliseyna-zaradi-padnali-darveta",
-      "date": "2026-11-29",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Снегът остави домакинства без ток в Габровско: \"Забравени сме от Господа\"",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438076-snegat-ostavi-domakinstva-bez-tok-v-gabrovsko-zabraveni-sme-ot-gospoda",
-      "date": "2026-11-29",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Борисов обеща отмяна на данъчните тежести и мерки срещу скъпите горива (ВИДЕО)",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438074-borisov-obeshta-otmyana-na-danachnite-tezhesti-i-merki-sreshtu-skapite-goriva-video",
-      "date": "2026-11-29",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Ураганен вятър и нулева видимост на Подбалканския път между Мъглиж и Николаево",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438071-uraganen-vyatar-i-nuleva-vidimost-na-podbalkanskiya-pat-mezhdu-maglizh-i-nikolaevo",
-      "date": "2026-11-29",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Дрифтъри блъскат снегорини в София, близо 100 000 евро глоби за некачествено почистване",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438069-driftari-blaskat-snegorini-v-sofiya-blizo-100-000-evro-globi-za-nekachestveno-pochistvane",
       "date": "2026-11-29",
       "source": "BG ON AIR",
       "lang": "bg",
