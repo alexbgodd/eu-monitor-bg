@@ -1,24 +1,393 @@
 {
-  "updated": "2026-11-28 17:41",
-  "count": 59,
+  "updated": "2026-11-29 15:36",
+  "count": 52,
   "items": [
     {
-      "title": "Милен Митев: Обществените медии в цяла Европа са сред медите, на които хората имат най-голямо доверие - СЪЮЗ НА БЪЛГАРСКИТЕ ЖУРНАЛИСТИ",
-      "desc": "Милен Митев: Обществените медии в цяла Европа са сред медите, на които хората имат най-голямо доверие СЪЮЗ НА БЪЛГАРСКИТЕ ЖУРНАЛИСТИ",
+      "title": "Проект предвижда 1,2 млн. евро за десет държавни университета - Ruse news",
+      "desc": "Проект предвижда 1,2 млн. евро за десет държавни университета Ruse news",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEZkOHpTSzV6U0VHOXNoTUlRckFEQ1ZVRUNUQm56ZS1Lb2RUZ1V4MTBYWG9tbFNhT202Wk1fNWtlaFpMVGVGc05uQ0stM2hmVk5lU19pUGE0NXpNTjk4R18xRFhHN2VqZURaU3FqUEV4TlVCdkhIdnpnQUlBUjcyZjhOVG5qWHdFY29KTjhZWmhvUVFYRXdGMkxXRDNxVGhhUWZr?oc=5",
+      "date": "2026-11-29",
+      "source": "Google News BG",
+      "lang": "bg",
+      "topic": "образование"
+    },
+    {
+      "title": "EU earthquake: Brussels weighs postponing €30B NextGenerationEU debt payments amid crisis - Bankingnews",
+      "desc": "EU earthquake: Brussels weighs postponing €30B NextGenerationEU debt payments amid crisis Bankingnews",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQWdUeV96bk43ai1pMVU5Q1c4bG1teDd5S1hFRkdOd1RGUEFEZW1CNFR1azExRkhwM0YzckxfNzlPcEJsczVKeno5UjNKNVh5Qm8xWkpzRTNxLW1nX1JaTmRzeEV3LWlMcEdKLWlWa29jYXpGUUtvZnNHUl9rblZBVGlVQWNjT3VSSmJYZV9CTk5yNkdQNG12VWwxV0o0Yk13c1hIeGx6QXdtblF4cWZLS2lJajBadGQ2Q2hNeUNhMndXY2ZuTTZwdHVfTmNmOXJQUUljV0doVnBEWXlMd2dUYjg4UC1Xd1VJT3E5WS1panhXU00?oc=5",
+      "date": "2026-11-29",
+      "source": "Google News EN",
+      "lang": "en",
+      "topic": "eu"
+    },
+    {
+      "title": "Георг Георгиев: Само едно място днес беше по-зле от улиците на София и това беше летището",
+      "desc": "Само едно място днес беше по-зле от улиците на София и това беше летището. И не, не защото Столична община беше се справила с работата си, а просто ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Georg-Georgiev-Samo-edno-myasto-dnes-beshe-po-zle-ot-ulicite-na-Sofiya-i-tova-beshe-letishteto-3064165",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общини"
+    },
+    {
+      "title": "Транспортният министър разпореди проверка на летището в София и наземните оператори заради хаоса с полетите",
+      "desc": "Министърът на транспорта и съобщенията Георги Пеев е разпоредил проверки на концесионера на летище \"Васил Левски“ – \"СОФ Кънект“, както и ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Transportniyat-ministur-razporedi-proverka-na-letishteto-v-Sofiya-i-nazemnite-operatorizaradi-haosa-s-poletite-3064150",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Опасно време: Леден ден в цялата страна на 30 ноември и оранжев код за дъжд и сняг в Бургаско",
+      "desc": "От НИМХ издадоха предупреждения от жълт и оранжев код за 30 ноември за ледено време, дъжд и сняг. Единствено за Бургас е в сила оранжев код за дъжд ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Opasno-vreme-Leden-den-v-cyalata-strana-na-30-noemvri-i-oranzhev-kod-za-duzhd-i-snyag-v-Burgasko-3064141",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Гъста мъгла по АМ \"Тракия\"!",
+      "desc": "АПИ предупреди шофьорите да карат с повишено внимание по АМ \"Тракия\" между км 55 и км 71 (между Ихтиман и Пазарджик), и в двете посоки ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Gusta-mugla-po-AM-Trakiya--3064113",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Корнелия Нинова: Институциите се оправдават за безхаберието си с най-естественото нещо – сняг през ноември",
+      "desc": "Вали сняг през зимата. Представяте ли си? Правителство, агенции, институции се оправдават за безхаберието си с най-естественото нещо – сняг през ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Korneliya-Ninova-Instituciite-se-opravdavat-zabezhaberieto-si-s-nai-estestvenoto-neshto-snyag-prez-noemvri-3064104",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Велислава Петрова: В болницата в Марсилия остава наш сънародник, чието състояние се е влошило",
+      "desc": "В болницата в Марсилия остава още един наш сънародник, чието състояние се е влошило. България е в готовност да съдейства за прибирането му, щом ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Velislava-Petrova-V-bolnicata-v-Marsiliya-ostava-nash-sunarodnik-chieto-sustoyanie-se-e-vloshilo-3064100",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "социални"
+    },
+    {
+      "title": "Ивайло Мирчев с критика към Карбовски: На какво може да научи младите?",
+      "desc": "Не ми е работа кой по какви партийни семинари ходи. Всеки е свободен да присъства, където пожелае. Но ми е много интересно защо точно Карбовски се ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Ivailo-Mirchev-s-kritika-kum-Karbovski-Na-kakvo-mozhe-da-nauchi-mladite-3064095",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "МВнР предупреди за възможни закъснения и отменени полети в шест европейски държави заради интензивните снеговалежи",
+      "desc": "МВнР информира българските граждани, пътуващи в Европа, че поради влошени метеорологични условия, интензивни снеговалежи и заледявания се очакват ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/MVnR-predupredi-za-vuzmozhni-zakusneniya-i-otmeneni-poleti-v-shest-evropeiski-durzhavi-zaradiintenzivnite-snegovalezhi-3064092",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "eu"
+    },
+    {
+      "title": "Затворени проходи и ограничения заради тежката зимна обстановка, АПИ отново призова да се пътува само при необходимост",
+      "desc": "Усложнена е пътната обстановка в редица райони на страната заради интензивни снеговалежи, снегонавявания, преспи и необходимост от снегопочистване. ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Zatvoreni-prohodi-i-ogranicheniya-zaradi-tezhkata-zimna-obstanovka-API-otnovo-prizova-da-se-putuva-samo-pri-neobhodimost-3064076",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Задръстване на \"Петрохан\"",
+      "desc": "Задръстване на прохода \"Петрохан\", съобщават пътуващи в групата \"Забелязано в Петрохан\". По думите им на места по пътя има ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Zadrustvane-na-Petrohan-3064071",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Редица населени места останаха без ток, свикан е кризисен щаб",
+      "desc": "От електрорапределителното дружество EVN дадоха информация относно обстановката в заснежените райони. Редица селища са без ток и е свикан кризисен ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Redica-naseleni-mesta-ostanaha-bez-tok-svikan-e-krizisen-shtab-3064070",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Само за 6 часа: Близо 2000 сигнала са подадени заради неблагоприятната метеорологична обстановка",
+      "desc": "Общо 1 935 сигнала за инциденти и произшествия, свързани с неблагоприятните метеорологични условия, са постъпили на Единния европейски номер 112 в ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Samo-za-6-chasa-Blizo-2000-signala-sa-podadeni-zaradi-neblagopriyatnata-meteorologichna-obstanovka-3064043",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "eu"
+    },
+    {
+      "title": "\"Не е просто футболен инцидент\": Сезираха СГП за нападението над левскари в Марсилия",
+      "desc": "Председателят на Комисията за децата, младежта и спорта към Столичния общински съвет и адвокат Димитър Шалъфов сезира Софийска градска прокуратура ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Ne-e-prosto-futbolen-incident-Seziraha-SGP-za-napadenieto-nad-levskari-v-Marsiliya-3064038",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общини"
+    },
+    {
+      "title": "Румена Филипова: Испанската икономика представлява парадокс",
+      "desc": "Това, което виждаме в Испания се повтаря до някаква степен и в България като проблемите, свързани с растящите цени, с инфлацията, наемите и цените на ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Rumena-Filipova-Ispanskata-ikonomika-predstavlyava-paradoks-3064033",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "бизнес"
+    },
+    {
+      "title": "Километрично задръстване и блокаж на АМ \"Хемус\". Ограничиха части от магистралата",
+      "desc": "Километрично задръстване и блокаж на АМ \"Хемус\" заради завъртял се тир. Това става ясно от информация на АПИ и кадри в социалните мрежи. ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Kilometrichno-zadrustvane-i-blokazh-na-AM-Hemus-Ogranichiha-chasti-ot-magistralata-3064012",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "социални"
+    },
+    {
+      "title": "Транспортният министър обвини собственика на танкера \"Кайрос\" в бездействие",
+      "desc": "Имаме всички основания предвид движението да считаме, че заради силните вълни и бурното море котвата се е скъсала и корабът е започнал да дрейфа. ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Transportniyat-ministur-obvini-sobstvenika-na-tankera-Kairos-v-bezdeistvie-3064011",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "НИМХ обяви къде ще е най-студено през следващите 2 нощи, на места ще се усеща като -35 градуса",
+      "desc": "Къде ще е най-студено през следващите две нощи? НИМХ обяви актуалните данни, показа справка на ФОКУС. Започваме декември с температури на усещане в ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/NIMH-obyavi-kude-shte-e-nai-studeno-prez-sledvashtite-2-noshti-na-mesta-shte-se-useshta-kato-35-gradusa-3063958",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Само около 10 000 - 30 000 българи ще получат ваучери за храна, всичко друго е изчерпано",
+      "desc": "\"Всички индивидуални квоти за ваучери за храна, които са около 100, вече са раздадени. Това означава, че операторите работят с последната си ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Samo-okolo-10-000-30-000-bulgari-shte-poluchat-vaucheri-za-hrana-vsichko-drugo-e-izcherpano-3063956",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Борисов за правителството на Радев: Толкова са некадърни! Ако преди глобите са били 3000 лева, ги направиха 3000 евро, цените също!",
+      "desc": "ЕК опроверга Радев – глобата за свръхдефицита на България не е свързана с въвеждането на еврото. От отговора на Комисията за БНР става ясно, че ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Borisov-za-pravitelstvoto-na-Radev-Tolkova-sa-nekadurni-Ako-predi-globite-sa-bili-3000-leva-gi-napraviha-3000-evro-cenite-sushto-3063954",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Директор на БДЖ за дерайлиралия влак София - Варна: Няма бедстващи пътници",
+      "desc": "Няма бедстващи пътници във връзка с лошите метеорологични условия от настъпващата зима. Това заяви изпълняващият длъжността зам.-генерален директор ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Direktor-na-BDZh-za-derailiraliya-vlak-Sofiya-Varna-Nyama-bedstvashti-putnici-3063953",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Главен комисар Джартов: Ситуацията не е чак толкова драматична, не за първи път вали сняг",
+      "desc": "Ситуацията не е чак толкова драматична, не за първи път вали сняг. Това сподели тази сутрин директора на Главна дирекция \"Пожарна безопасност и ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Glaven-komisar-Dzhartov-Situaciyata-ne-e-chak-tolkova-dramatichna-ne-za-purvi-put-vali-snyag-3063915",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Проходът \"Петрохан\" е затворен, снегът е много, а тир аварира и не мърда",
+      "desc": "Проходът \"Петрохан\" е затворен. Това става ясно от официално съобщение на АПИ, както и от сигнали на шофьори. Има много сняг и пътят е ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Prohodut-Petrohan-e-zatvoren-snegut-e-mnogo-a-tir-avarira-i-ne-murda-3063893",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Снежен ад по АМ \"Струма\"!",
+      "desc": "За усложнена пътна обстановка по автомагистрала \"Струма\" съобщи читател на ФОКУС. На терен има снегопочистващи машини, но въпреки това ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Snezhen-ad-po-AM-Struma--3063886",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Разказ от летището в София: 5 часа чакане на багаж! Искаме отговори, не оправдания!",
+      "desc": "Часът е 06:25... Пет часа чакане на багаж! Да, цели пет часа след кацането, чакаме куфарите си на летище София, терминал 1 с Wizzair. Никаква ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Razkaz-ot-letishteto-v-Sofiya-5-chasa-chakane-na-bagazh-Iskame-otgovori-ne-opravdaniya-3063876",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Преустановено движението на влакове в няколко железопътни участъка",
+      "desc": "Заради обилния снеговалеж и лошите метеорологични условия е преустановено движението на влаковете в няколко железопътни участъка, съобщават от ДП ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Preustanoveno-dvizhenieto-na-vlakove-v-nyakolko-zhelezoputni-uchastuka-3063848",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "55 см сняг измериха на едно място в България",
+      "desc": "55 см сняг измериха във вилна зона Зелин, Ботевградско. Това стана ясно от публикация на НИМХ. Вилна зона Зелин е известна вилна и курортна ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/55-sm-snyag-izmeriha-na-edno-myasto-v-Bulgariya-3063830",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "туризъм"
+    },
+    {
+      "title": "Проф. Павлов: Това е един триумф на справедливостта, който много рядко се случва в историята ни",
+      "desc": "Това, което направи Мария Атанасова и нейното семейство, показва, че въпреки ньойската катастрофа, ние имаме борбен дух като хора. Това каза пред ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Prof-Pavlov-Tova-e-edin-triumf-na-spravedlivostta-koito-mnogo-ryadko-se-sluchva-v-istoriyata-ni-3063829",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "\"Спартан\" прибра у нас двама ранени фенове от Марсилия",
+      "desc": "Военнотранспортният самолет \"Спартан“ прибра в България двама пострадали фенове на Левски след жестокия инцидент във Франция на мача с ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Spartan-pribra-u-nas-dvama-raneni-fenove-ot-Marsiliya-3063806",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Тир катастрофира на АМ \"Тракия\" и блокира движението към София",
+      "desc": "Тир е катастрофирал на АМ \"Тракия\" в посока София. За това съобщават българи в социалните мрежи. Камионът пречи на движението към ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Tir-katastrofira-na-AM-Trakiya-i-blokira-dvizhenieto-kum-Sofiya-3063785",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "социални"
+    },
+    {
+      "title": "АПИ: Обстановката в България е усложена, 1062 машини са на терен от 06:00 часа!",
+      "desc": "В по-голямата част от страната вали сняг, а на места има силен вятър, снегонавявания и намалена видимост. Температурите са предимно отрицателни, ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/API-Obstanovkata-v-Bulgariya-e-uslozhena-1062-mashini-sa-na-teren-ot-06-00-chasa-3063780",
+      "date": "2026-11-29",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "МВнР предупреди за проблеми с полетите в 6 европейски държави заради снега",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438092-mvnr-predupredi-za-problemi-s-poletite-v-6-evropeyski-darzhavi-zaradi-snega",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "eu"
+    },
+    {
+      "title": "АПИ публикува кадри от пътната обстановка в страната в реално време",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438091-api-publikuva-kadri-ot-patnata-obstanovka-v-stranata-v-realno-vreme",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Снежна буря блокира пътища в страната, вълните край Болата достигнаха 5 метра",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438083-snezhna-burya-blokira-patishta-v-stranata-valnite-kray-bolata-dostignaha-5-metra",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Двама китайски моряци са на борда на \"Кайрос\", собственикът има 30 дни да го изтегли",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438081-dvama-kitayski-moryatsi-sa-na-borda-na-kayros-sobstvenikat-ima-30-dni-da-go-iztegli",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Стабилно е състоянието на пострадалите българи в Марсилия",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438078-stabilno-e-sastoyanieto-na-postradalite-balgari-v-marsiliya",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Влак с над 200 пътници беше блокиран часове на гара Елисейна заради паднали дървета",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438077-vlak-s-nad-200-patnitsi-beshe-blokiran-chasove-na-gara-eliseyna-zaradi-padnali-darveta",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Снегът остави домакинства без ток в Габровско: \"Забравени сме от Господа\"",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438076-snegat-ostavi-domakinstva-bez-tok-v-gabrovsko-zabraveni-sme-ot-gospoda",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Борисов обеща отмяна на данъчните тежести и мерки срещу скъпите горива (ВИДЕО)",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438074-borisov-obeshta-otmyana-na-danachnite-tezhesti-i-merki-sreshtu-skapite-goriva-video",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Ураганен вятър и нулева видимост на Подбалканския път между Мъглиж и Николаево",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438071-uraganen-vyatar-i-nuleva-vidimost-na-podbalkanskiya-pat-mezhdu-maglizh-i-nikolaevo",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Дрифтъри блъскат снегорини в София, близо 100 000 евро глоби за некачествено почистване",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438069-driftari-blaskat-snegorini-v-sofiya-blizo-100-000-evro-globi-za-nekachestveno-pochistvane",
+      "date": "2026-11-29",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Милен Митев: Обществените медии в цяла Европа са сред медиите, на които хората имат най-голямо доверие - СЪЮЗ НА БЪЛГАРСКИТЕ ЖУРНАЛИСТИ",
+      "desc": "Милен Митев: Обществените медии в цяла Европа са сред медиите, на които хората имат най-голямо доверие СЪЮЗ НА БЪЛГАРСКИТЕ ЖУРНАЛИСТИ",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWWjViRGdwU2RzYm1jbmFJODFlZHN3THRIUm5CUjlZb1YtVS02ckJuNEgzcVVCN01mVm14bmdKVktjVTVONU9OQmhmUjdnY3BL?oc=5",
       "date": "2026-11-28",
       "source": "Google News BG",
       "lang": "bg",
       "topic": "общи"
-    },
-    {
-      "title": "В България всеки трети проверен камион е с акт - News24sofia.eu",
-      "desc": "В България всеки трети проверен камион е с акт News24sofia.eu",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hZXgySWZQZ3g4REgyVUlmb2xBSEs1WkRBV0U0MTNfWGNtMFVzdjdQTU9Tbm9FSmJaTllqYmd4UVpSTVZvMmgtbjE3QnJIQnozUG15aTQ4TkZYUGx0VVB6aFVjLTlaRGxzaFhVbjEybURrTmVFei1QYQ?oc=5",
-      "date": "2026-11-28",
-      "source": "Google News BG",
-      "lang": "bg",
-      "topic": "eu"
     },
     {
       "title": "Bulgaria’s small and medium-sized businesses remain among the least digitalised in the EU - BGNES",
@@ -28,375 +397,6 @@
       "source": "Google News EN",
       "lang": "en",
       "topic": "eu"
-    },
-    {
-      "title": "Еврокомисията опроверга твърдение на Радев за бюджетния дефицит",
-      "desc": "Еврокомисията опроверга твърдение на Радев по повод бюджета. Предложената от Европейската комисия глоба заради свръхдефицита на България не е свързана с въвеждането на еврото, става ясно от отговор на ЕК до БНР. Оттам поясняват, че всяка държава...",
-      "url": "https://www.dnevnik.bg/politika/2026/11/28/4985709_evrokomisiiata_oproverga_tvurdenie_na_radev_za_bjudjeta/?ref=rss",
-      "date": "2026-11-28",
-      "source": "Dnevnik.bg",
-      "lang": "bg",
-      "topic": "eu"
-    },
-    {
-      "title": "Дияна Русинова: С други думи… \"Зимата ни изненада\", пак",
-      "desc": "Ограничено е движението по път I-1 (Е-79) между кръстовището за Вършец и село Краводер, област Враца. Това пише във профила си във Фейсбук Дияна ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Diyana-Rusinova-S-drugi-dumi-Zimata-ni-iznenada-pak-3063666",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общини"
-    },
-    {
-      "title": "Зимната обстановка в Северна България се усложнява, въвеждат поетапни ограничения за камионите над 12 тона",
-      "desc": "През следващите часове поради усложнената метеорологична обстановка поетапно ще бъде ограничавано движението на камиони над 12 т по пътни участъци в ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Zimnata-obstanovka-v-Severna-Bulgariya-se-uslozhnyava-vuvezhdat-poetapni-ogranicheniya-za-kamionite-nad-12-tona-3063655",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "НИМХ: Всяко пътуване, което не е изключително наложително, да бъде отложено",
-      "desc": "До края на деня в цяла Северна България очакваме дъждът да премине в сняг. Образуване на значителна снежна покривка очакваме в Предбалкана, над 30 ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/NIMH-Vsyako-putuvane-koeto-ne-e-izklyuchitelno-nalozhitelno-da-bude-otlozheno-3063643",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Военният \"Спартан\" излетя за Марсилия, за да прибере пострадалите ни сънародници",
-      "desc": "По разпореждане на министъра на отбраната Димитър Стояноввоеннотранспортен самолет \"Спартан“ от състава на Военновъздушните сили изпълнява полет ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Voenniyat-Spartan-izletya-za-Marsiliya-za-da-pribere-postradalite-ni-sunarodnici-3063639",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Асен Василев: Заложеният бюджет е катастрофа",
-      "desc": "Заложеният бюджет е катастрофа за страната, защото за първи път от 2012–2013 г. насам води до обедняване на хората. Това каза лидерът на ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Asen-Vasilev-Zalozheniyat-byudzhet-e-katastrofa-3063636",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "екология"
-    },
-    {
-      "title": "Катастрофа ограничи движението Плевен - Ловеч",
-      "desc": "Катастрофа между 26-ия и 28-ия километър след разклона за ловешкото село Слатина ограничи движението по пътя Плевен - Ловеч. В момента то се ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Katastrofa-ogranichi-dvizhenieto-Pleven-Lovech-3063634",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Заради обилните валежи и силните ветрове: Над 190 сигнала за щети са подадени на телефон 112 в цялата страна",
-      "desc": "Над 190 са постъпилите сигнали на телефон 112 за щети, свързани с валежите и силните ветрове за периода от 7:00 ч. до 17:00 ч. днес. Това показват ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Zaradi-obilnite-valezhi-i-silnite-vetrove-Nad-190-signala-za-shteti-sa-podadeni-na-telefon-112-v-cyalata-strana-3063633",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Проф. Тодоров: Обединеното кралство има желание да участва с много по-щадящи мита на европейския единен пазар",
-      "desc": "Не ми се вярва Великобритания отново да се присъедини към ЕС в близко бъдеще поради ред причини, включително и чувството на правителствата на ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Prof-Todorov-Obedinenoto-kralstvo-ima-zhelanie-da-uchastva-s-mnogo-po-shtadyashti-mita-na-evropeiskiya-edinen-pazar-3063626",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "eu"
-    },
-    {
-      "title": "АПИ: 431 снегопочистващи машини обработват настилките по републиканските пътища, трасетата са почистени",
-      "desc": "431 снегопочистващи машини обработват настилките по републиканските пътища. Трасетата са почистени, проходими при зимни условия, трафикът се ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/API-431-snegopochistvashti-mashini-obrabotvat-nastilkite-po-republikanskite-putishta-trasetata-sa-pochisteni-3063614",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Тежка зимна обстановка на прохода \"Шипка\"",
-      "desc": "Зимната обстановка на прохода \"Шипка\" се влошава заради продължаващия обилен снеговалеж. На място има десетки снегорини, които обработват ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Tezhka-zimna-obstanovka-na-prohoda-Shipka-3063600",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Първи сняг в много части от страната: Каква е зимната обстановка",
-      "desc": "Обилен снеговалеж обхвана много части от България. Снегопочистващи машини обработват пътната мрежа. От АПИ съобщиха, че при натрупване на снежна ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Purvi-snyag-v-mnogo-chasti-ot-stranata-Kakva-e-zimnata-obstanovka-3063599",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "От МВР предупреждават за нова измама: Не отговаряйте на подобни съобщения",
-      "desc": "От Министерството на вътрешните работи предупредиха за нов вид фишинг измама чрез текстови съобщения, изпращани от името на куриерска фирма. Голяма ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Ot-MVR-preduprezhdavat-za-nova-izmama-Ne-otgovaryaite-na-podobni-suobshteniya-3063593",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "бизнес"
-    },
-    {
-      "title": "\"Проветрявайте си главите от феминистка пропаганда\": Зорница Гюцова с реакция след призива за докладване на профилите й",
-      "desc": "Отново някой е тръгнал да се прави на мъж и насъсква хората да ме докладват и да ми изтрият профилите. Уви, все още има подмазвачи на жените, които ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Provetryavaite-si-glavite-ot-feministka-propaganda-Zornica-Gyucova-s-reakciya-sled-priziva-za-dokladvane-na-profilite-i-3063569",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Министър Ивкова: За да транспортираме пострадалите в Марсилия българи, е нужна информация за състоянието им",
-      "desc": "Министърът на здравеопазването Катя Ивкова е в непрекъснат контакт с колегите си от болницата в Марсилия по повод състоянието на фенове на футболен ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Ministur-Ivkova-Za-da-transportirame-postradalite-v-Marsiliya-bulgari-e-nuzhna-informaciya-za-sustoyanieto-im-3063566",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "Изпращат военнотранспортен самолет до Марсилия, за да прибере пострадалите българи",
-      "desc": "Военнотранспортният самолет \"Спартан“ ще пристигне в Марсилия, за да прибере в България пострадалите граждани. Това обявиха от МВнР. От ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Izprashtat-voennotransporten-samolet-do-Marsiliya-za-da-pribere-postradalite-bulgari-3063557",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Пътуващи: Снегорините вече работят на \"Петрохан\"",
-      "desc": "В прохода \"Петрохан“ вече се е образувала снежна покривка. Пътуващи през прохода съобщават, че снегорини вече почистват пътното платно. Към ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Putuvashti-Snegorinite-veche-rabotyat-na-Petrohan-3063551",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Проф. Дайнов: Идеологията на образованието ни е да произвежда бурмички, които да работят това, което им се казва",
-      "desc": "В България има добро и активно гражданско общество, което обаче не може да компенсира лошата конструкция на политическата система, която е пълна с ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Prof-Dainov-Ideologiyata-na-obrazovanieto-ni-e-da-proizvezhda-burmichki-koito-da-rabotyat-tova-koeto-im-se-kazva-3063549",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "Мирчев с критика към управляващите: Има един все по-разпознаваем арогантен управленски маниер – да лъжат без да им мигне окото и да вярват в собствената си пропаганда",
-      "desc": "Наложи се ЕК отново да обяснява на Радев елементарни факти. Този път заради внушенията му, че приемането ни в еврозоната може да е било политически ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Mirchev-s-kritika-kum-upravlyavashtite-Ima-edin-vse-po-razpoznavaem-aroganten-upravlenski-manier-da-luzhat-bez-da-im-migne-okoto-i-da-vyarvat-v-sobstvenata-si-propaganda-3063545",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Приеха резолюция срещу нападението на феновете на \"Левски\" по предложение на ГЕРБ-СДС",
-      "desc": "С пълно мнозинство European Democrat Students (EDS) приеха резолюция срещу нападението на феновете на \"Левски\" в Марсилия, внесена от ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Prieha-rezolyuciya-sreshtu-napadenieto-na-fenovete-na-Levski-po-predlozhenie-na-GERB-SDS-3063543",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "eu"
-    },
-    {
-      "title": "Пътник на авариралия самолет Мадрид-София: Всички бяхме сигурни, че ще умрем!",
-      "desc": "В нощта на 23 ноември 2026 година самолет, изпълняващ полет от Мадрид до София, кацна аварийно в Барселона. Причината е, че един от двигателите се е ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Putnik-na-avariraliya-samolet-Madrid-Sofiya-Vsichki-byahme-sigurni-che-shte-umrem-3063525",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Кола се удари в мантинелите край Вакарел",
-      "desc": "За аварирал автомобил на АМ \"Тракия\" съобщават пътуващи. Инцидентът е станал край Вакарел. От споделените в социалните мрежи кадри се ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Kola-se-udari-v-mantinelite-krai-Vakarel-3063513",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "Пенсионери с минимална пенсия ще трябва да заплащат близо 80 евро за вадене на зъб при хирург?",
-      "desc": "Пенсионер с около 350 евро пенсия. Има направление от зъболекаря си за вадене на два зъба при хирург. Досега това минаваше по здравна каса. Днес може ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Pensioneri-s-minimalna-pensiya-shte-tryabva-da-zaplashtat-blizo-80-evro-za-vadene-na-zub-pri-hirurg-3063500",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "Meteo Balkans: Зимната обстановка в Сърбия е много лоша, скоро и в България!",
-      "desc": "Синоптичната обстановка се влошава в Сърбия, съобщиха от Meteo Balkans. Те разпространиха кадри от магистрала там, която е затрупана от сняг, а ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Meteo-Balkans-Zimnata-obstanovka-v-Surbiya-e-mnogo-losha-skoro-i-v-Bulgariya-3063495",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Провериха стотици камиони, около 40% от нарушенията са за претоварване",
-      "desc": "Около 40% от всички установени нарушения при специализираната контролна акция на Изпълнителна агенция \"Автомобилна администрация\" и МВР са ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Proveriha-stotici-kamioni-okolo-40-ot-narusheniyata-sa-za-pretovarvane-3063483",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Сигнал от АМ \"Тракия\": Автомобил се движи с опасно ниска скорост",
-      "desc": "Предупреждение за опасност на АМ \"Тракия\". По информация на потребител от Facebook групата \"Магистрала Тракия\" бял автомобил се ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Signal-ot-AM-Trakiya-Avtomobil-se-dvizhi-s-opasno-niska-skorost-3063473",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Много сняг на прохода \"Петрохан\", пътят е изцяло заснежен",
-      "desc": "Сняг натрупа на прохода \"Петрохан\", сигнализират шофьори във Facebook. От публикуваните кадри се вижда, че снегът вече е доста понатрупал ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Mnogo-snyag-na-prohoda-Petrohan-putyat-e-izcyalo-zasnezhen-3063457",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "В навечерието на празниците: Дядо Коледа обикаля Родопите с влак",
-      "desc": "В навечерието на Коледните празници и тази година Дядо Коледа ще пътува с влак. Този път пътуването на белобрадия старец ще започне на 19 декември в ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/V-navecherieto-na-praznicite-Dyado-Koleda-obikalya-Rodopite-s-vlak-3063451",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "МВнР: Към момента двама души са под лекарско наблюдение в Марсилия",
-      "desc": "Към момента трима български граждани се намират в болнично заведение, от които двама са под лекарско наблюдение след сблъсъците в Марсилия. Това ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/MVnR-Kum-momenta-dvama-dushi-sa-pod-lekarsko-nablyudenie-v-Marsiliya-3063431",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Закриват отделенията по нуклеарна медицина в Шумен и Стара Загора поради липса на специалисти?",
-      "desc": "МЗ осигурява централизирано лекарствени продукти и медицински изделия, включително радиофармацевтици, радионуклиди, генератори, китове и прекурсори ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Zakrivat-otdeleniyata-po-nuklearna-medicina-v-Shumen-i-Stara-Zagora-poradi-lipsa-na-specialisti-3063425",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "Андрей Гюров: Време е политиците да започнем да даваме пример, а не обществото на нас",
-      "desc": "Не е нужно да чакаме поредната трагедия, за да си припомним какво ни свързва. Не е нужно да сме от един отбор, за да сме едно общество. И е време ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Andrei-Gyurov-Vreme-e-politicite-da-zapochnem-da-davame-primer-a-ne-obshtestvoto-na-nas-3063403",
-      "date": "2026-11-28",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Дядо Коледа сменя шейната с влак - тръгва на коледна обиколка из Родопите",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/163-lyubopitno/438039-dyado-koleda-smenya-sheynata-s-vlak-tragva-na-koledna-obikolka-iz-rodopite",
-      "date": "2026-11-28",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "България побеля - сняг затрупва страната, очакват се преспи до 50 см (ВИДЕО)",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438037-balgariya-pobelya-snyag-zatrupva-stranata-ochakvat-se-prespi-do-50-sm-video",
-      "date": "2026-11-28",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Служители на МВР на протест: Системата изостава, а трудът се подценява (ВИДЕО)",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438034-sluzhiteli-na-mvr-na-protest-sistemata-izostava-a-trudat-se-podtsenyava-video",
-      "date": "2026-11-28",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "Катастрофа затруднява движението по пътя Плевен - Ловеч",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438033-katastrofa-zatrudnyava-dvizhenieto-po-patya-pleven-lovech",
-      "date": "2026-11-28",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "България изпраща \"Спартан\" за ранените фенове на \"Левски\" след напрежението в Марсилия",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438032-balgariya-izprashta-spartan-za-ranenite-fenove-na-levski-sled-naprezhenieto-v-marsiliya",
-      "date": "2026-11-28",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Катастрофа с пострадали затвори част от пътя Русе - Разград",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438019-katastrofa-s-postradali-zatvori-chast-ot-patya-ruse-razgrad",
-      "date": "2026-11-28",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Шедьовър на Колю Фичето тъне в забрава: Църква във Велико Търново е затворена от десетилетия",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438018-shedyovar-na-kolyu-ficheto-tane-v-zabrava-tsarkva-vav-veliko-tarnovo-e-zatvorena-ot-desetiletiya",
-      "date": "2026-11-28",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Служители на МВР искат по-високи заплати - излязоха на протест в София (СНИМКИ)",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/188-gallery/438017-sluzhiteli-na-mvr-iskat-po-visoki-zaplati-izlyazoha-na-protest-v-sofiya-snimki",
-      "date": "2026-11-28",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Ще върнат ли книгите интереса към четенето - студенти организират специални събития",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438014-shte-varnat-li-knigite-interesa-kam-cheteneto-studenti-organizirat-spetsialni-sabitiya",
-      "date": "2026-11-28",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "образование"
-    },
-    {
-      "title": "Ниските заплати изкараха служители на МВР от цялата страна на протест в София",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438013-niskite-zaplati-izkaraha-sluzhiteli-na-mvr-ot-tsyalata-strana-na-protest-v-sofiya",
-      "date": "2026-11-28",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
     },
     {
       "title": "Брюксел: Няма споразумение за общия бюджет на ЕС до 2034 г. - Darik.bg",
@@ -466,69 +466,6 @@
       "desc": "Подготвяните специални емисии български държавни ценни книжа (ДЦК) за физически лица в размер на 300 млн. евро догодина ще бъде усвоена без проблем от българския ритейл пазар. Идеята на тези емисии е да научат хората, че могат да инвестират с относително нисък риск с цел ритейл базата да се разшири.",
       "url": "https://www.bloombergtv.bg/a/16-biznes-start/167512-darzhaven-pul-na-borsata-shte-e-v-polza-na-tsyalata-ikonomika",
       "date": "2026-11-27",
-      "source": "Bloomberg TV BG",
-      "lang": "bg",
-      "topic": "бизнес"
-    },
-    {
-      "title": "ЕС е разделен за финансирането на Украйна на фона на преговорите за бюджета - bloombergtv.bg",
-      "desc": "ЕС е разделен за финансирането на Украйна на фона на преговорите за бюджета bloombergtv.bg",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX3p4M3ZMaV9acmtqX3NsRUFCYlUwS01iTlhJUzBIcm1ETG5SZ200YlVlVE5UYVotZHQ0M2l0UVhEQVRzaVU5RnhiMl9OdjlZcHc0R2RmWDR1Ym1ZTTBuMm9wTnlCZEdhd1Rhd1pmT2VGX0M1alI4T1N3NXdLRmg4aWJRMlliSFVsME5JVkdqME9qWVVLTElXTE1XZFYzOHpMRzVxcFh2YWx2RnJrTDlXYkx5YkRxemw0MHRuRWFiaw?oc=5",
-      "date": "2026-11-26",
-      "source": "Google News BG",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Call for Applications: Information Measures for the EU Cohesion Policy Project Grants - fundsforNGOs - Grants and Resources for Sustainability",
-      "desc": "Call for Applications: Information Measures for the EU Cohesion Policy Project Grants fundsforNGOs - Grants and Resources for Sustainability",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb0RJM3NvYllaTkFWMUFpZlBPS1AtblNRMV9GR2J0Q21qWXhfRWgtOURjbHNwMFVleTBMUFRWU1ZYc0FhVzl2REVHaFE5MXJyNFV1bFlZbmRqUUg0YjgzM3N6c3FrVmlHLTNJc1RsbU92a3p2SVdNSzhSUkpQd0xoTDY2RDVnbV9uM1psS1ItcUwyZDVRSlVPXzFvVWEyaUFfN3RvaFl3bk84YktweC1DSExsMTVQM0JsamhRaTZoZVpYY0dxekcxUlFDa9IBywFBVV95cUxPb0RJM3NvYllaTkFWMUFpZlBPS1AtblNRMV9GR2J0Q21qWXhfRWgtOURjbHNwMFVleTBMUFRWU1ZYc0FhVzl2REVHaFE5MXJyNFV1bFlZbmRqUUg0YjgzM3N6c3FrVmlHLTNJc1RsbU92a3p2SVdNSzhSUkpQd0xoTDY2RDVnbV9uM1psS1ItcUwyZDVRSlVPXzFvVWEyaUFfN3RvaFl3bk84YktweC1DSExsMTVQM0JsamhRaTZoZVpYY0dxekcxUlFDaw?oc=5",
-      "date": "2026-11-26",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
-      "title": "COP-PILOT 2nd Open Call for Technology Development and Validation - fundsforNGOs - Grants and Resources for Sustainability",
-      "desc": "COP-PILOT 2nd Open Call for Technology Development and Validation fundsforNGOs - Grants and Resources for Sustainability",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDJVWkhHX1VucTNOUURfdXlieFE5NjNueEtBTW04Q2xWX0VTTVc4Z2NZT2ExamplaU9rM1VJcjg1RnpLbDM1ZmpXTXZnQ2VTNGN6cjB0V2xRVU5OSGp5bzJ6QmJaTXZzZVZXeFlkZm1hWHJsbkc3bHQzSnJ4VG1GOEhSWVN4VW5ucjByeGppcE9JMFRFWDhQeVE4Uzd2N0ZodV85X0pyZ2V6TzRzWW5jejRR0gGyAUFVX3lxTFB0MlVaSEdfVW5xM05RRF91eWJ4UTk2M254S0FNbThDbFZfRVNNVzhnY1lPYTFqamVpT2szVUlyODVGektsMzVmaldNdmdDZVM0Y3pyMHRXbFFVTk5IanlvMnpCYlpNdnNlVld4WWRmbWFYcmxuRzdsdDNKcnhUbUY4SFJZU3hVbm5yMHJ4amlwT0kwVEVYOFB5UThTN3Y3Rmh1XzlfSnJnZXpPNHNZbmN6NFE?oc=5",
-      "date": "2026-11-26",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
-      "title": "Пептидите - сигналната система между мозъка и тялото",
-      "desc": "Пептидите имат потенциала да променят подхода към профилактиката, медицината и възстановяването на човешките тъкани. Това се случва благодарение на способността си да участват в регулирането на конкретни биологични процеси. Основното предизвикателство пред учените е създаването на молекули, които до",
-      "url": "https://www.bloombergtv.bg/a/88-futurizam/167491-peptidite-signalnata-sistema-mezhdu-mozaka-i-tyaloto",
-      "date": "2026-11-26",
-      "source": "Bloomberg TV BG",
-      "lang": "bg",
-      "topic": "бизнес"
-    },
-    {
-      "title": "В Бюджет 2027 има риск от години свръхдефицит и глоби от Европа",
-      "desc": "Предложеният държавен бюджет за 2027 г. вероятно ще бъде приет окончателно във вида, в който премина на първо четене в сряда, но рамката му не демонстрира достатъчна амбиция за бързо излизане от процедурата по свръхдефицит. Това коментира финансовият анализатор Преслав Райков в предаването \"Бизнес с",
-      "url": "https://www.bloombergtv.bg/a/16-biznes-start/167449-v-byudzhet-2027-ima-risk-ot-godini-svrahdefitsit-i-globi-ot-evropa",
-      "date": "2026-11-26",
-      "source": "Bloomberg TV BG",
-      "lang": "bg",
-      "topic": "eu"
-    },
-    {
-      "title": "България може да избяга от туристическо клише чрез климатолечение",
-      "desc": "Здравният туризъм и климатолечението в България разполагат с изключителен природен и нормативен потенциал, който през последните десетилетия е останал недооценен, но предлага реална възможност за целогодишно съживяване на местните икономики и превръщането на страната в разпознаваема световна дестина",
-      "url": "https://www.bloombergtv.bg/a/16-biznes-start/167442-balgariya-mozhe-da-izbyaga-ot-turistichesko-klishe-chrez-klimatolechenie",
-      "date": "2026-11-26",
-      "source": "Bloomberg TV BG",
-      "lang": "bg",
-      "topic": "бизнес"
-    },
-    {
-      "title": "Цената на зелени опаковки вече не е оправдание за прехода от пластмаса",
-      "desc": "Кръговата икономика при опаковките вече преминава от декларативни цели към практическа икономика на суровините, логистиката и потребителските навици. Превръщането на отпадъчния поток в устойчив модел изисква съчетание между екологичен ефект и предприемаческа логика, при която продуктът решава реален",
-      "url": "https://www.bloombergtv.bg/a/114-spetsialni-proekti/167395-tsenata-na-zeleni-opakovki-veche-ne-e-opravdanie-za-prehoda-ot-plastmasa",
-      "date": "2026-11-26",
       "source": "Bloomberg TV BG",
       "lang": "bg",
       "topic": "бизнес"
