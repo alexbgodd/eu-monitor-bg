@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30 19:16",
-  "count": 57,
+  "updated": "2026-11-30 22:48",
+  "count": 58,
   "items": [
     {
       "title": "INSAIT привлече над 65 млн. евро за България - News24sofia.eu",
@@ -42,6 +42,15 @@
       "title": "Apply Now: Sustainable Media for Democracy Grant Programme - fundsforNGOs",
       "desc": "Apply Now: Sustainable Media for Democracy Grant Programme fundsforNGOs",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSHBKbmR1d3UwMXhrNXQwUjd0NlNQZ0hEQTZ0NE1JWXNpdHFETC0wOXY1TkVfRHdtLWJ2R0VKZTdJVDFRM0xhYTZJZUZlWG04TkU0QnVOMGkzdmY3Mjk5YVE5ZnpneXZCN3E1NTlHMll6TzU3QXQtT1R0Tzk0SFk4b1lQV0NKNXNacE1RSVhLYzZIQ05BVUJoWGpqRlRsSjR1UVlla3Bn0gGmAUFVX3lxTE1IcEpuZHV3dTAxeGs1dDBSN3Q2U1BnSERBNnQ0TUlZc2l0cURMLTA5djVORV9Ed20tYnZHRUplN0lUMVEzTGFhNkllRmVYbThORTRCdU4waTN2ZjcyOTlhUTlmemd5dkI3cTU1OUcyWXpPNTdBdC1PVHRPOTRIWThvWVBXQ0o1c1pwTVFJWEtjNkhDTkFVQmhYampGVGxKNHVRWWVrcGc?oc=5",
+      "date": "2026-11-30",
+      "source": "Google News EN",
+      "lang": "en",
+      "topic": "eu"
+    },
+    {
+      "title": "Bulgaria’s Budget Deficit Reaches 4% of GDP at End-October - БТА",
+      "desc": "Bulgaria’s Budget Deficit Reaches 4% of GDP at End-October БТА",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ2pRNExKTDZOWGhkaDlpVFkwdkg4SUc1YzNRN05xSGxXZ2xybEtMdTE1aUdBZ2lSeDhiR183Z1VldGVCcFNTQ2NFT2RXbkRqZm5jWUgxOFAyU1lVWEVwd21tdDdnM21VSUN1TEg3aUZ0SDhXZGpoQWV3NXBMTTJkUVg0am5YdzYwMjFuZG5wSHR5eUdTLWlHY2t0cEFoOTFIRmc?oc=5",
       "date": "2026-11-30",
       "source": "Google News EN",
       "lang": "en",
@@ -100,6 +109,42 @@
       "source": "Capital.bg",
       "lang": "bg",
       "topic": "eu"
+    },
+    {
+      "title": "Как се промениха цените на горивата през ноември: По-евтини бензин и дизел, по-скъп пропан-бутан",
+      "desc": "Сериозно поевтиняване при бензина и дизела и осезаем скок при цената на пропан-бутана отчита пазарът на горива у нас през ноември, показват данните ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Kak-se-promeniha-cenite-na-gorivata-prez-noemvri-Po-evtini-benzin-i-dizel-po-skup-propan-butan-3064896",
+      "date": "2026-11-30",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Проф. Шубранов: Много от днешните политици са недостойни за мястото, което заемат",
+      "desc": "Наградата за литература на Софийския университет е голямо признание за дългогодишния ми път в науката, поезията и превода, но истинската смисленост ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Prof-Shubranov-Mnogo-ot-dneshnite-politici-sa-nedostoini-za-myastoto-koeto-zaemat-3064888",
+      "date": "2026-11-30",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "образование"
+    },
+    {
+      "title": "Николай Попов поиска оставката на Катя Ивкова: Явно за тази дама животът на децата ни няма никакво значение!",
+      "desc": "Министърката на здравеопазването Катя Ивкова назначи за директор на \"Медицински надзор“ д-р Калин Калинов - лекар от клиниката \"Медикус ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Nikolai-Popov-poiska-ostavkata-na-Katya-Ivkova-Yavno-za-tazi-dama-zhivotut-na-decata-ni-nyama-nikakvo-znachenie-3064883",
+      "date": "2026-11-30",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "социални"
+    },
+    {
+      "title": "Костадин Костадинов: България може да получи 30 млрд. евро финансиране по китайска програма, ЕК обаче не ни разрешава",
+      "desc": "България има възможност да кандидатства за финансиране на мащабни инфраструктурни проекти в размер на около 30 млрд. евро по китайската инициатива ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Kostadin-Kostadinov-Bulgariya-mozhe-da-poluchi-30-mlrd-evro-finansirane-po-kitaiska-programa-EK-obache-ne-ni-razreshava-3064861",
+      "date": "2026-11-30",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общини"
     },
     {
       "title": "Спортни федерации се опълчиха срещу забраната на хазарта",
@@ -336,38 +381,29 @@
       "topic": "общи"
     },
     {
-      "title": "Архимандрит Никанор напусна Българската православна църква",
-      "desc": "Архимандрит Никанор (Христо Христов Мишков) обяви, че напуска Българската православна църква - Българска патриаршия (БПЦ-БП), считано от днес, 30 ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Arhimandrit-Nikanor-napusna-Bulgarskata-pravoslavna-curkva-3064590",
+      "title": "Авария оставя без вода Стара Загора и седем села на 1 декември",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438226-avariya-ostavya-bez-voda-stara-zagora-i-sedem-sela-na-1-dekemvri",
       "date": "2026-11-30",
-      "source": "Focus News",
+      "source": "BG ON AIR",
       "lang": "bg",
       "topic": "общи"
     },
     {
-      "title": "Протест на родители пред МЗ: Скандалното назначение на новия шеф на \"Медицински надзор\" предизвика вълна от недоволство",
-      "desc": "Десетки родители излязоха на протест пред Министерство на здравеопазването. Поводът е назначаването начело на Изпълнителната агенция ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Protest-na-roditeli-pred-MZ-Skandalnoto-naznachenie-na-noviya-shef-na-Medicinski-nadzor-predizvika-vulna-ot-nedovolstvo-3064581",
+      "title": "Пожар избухна в бензиностанция в София",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438222-pozhar-izbuhna-v-benzinostantsiya-v-sofiya",
       "date": "2026-11-30",
-      "source": "Focus News",
+      "source": "BG ON AIR",
       "lang": "bg",
-      "topic": "социални"
+      "topic": "общи"
     },
     {
-      "title": "Някога са били тук, днес ги няма: Никой не е виждал тези животни в България от десетилетия",
-      "desc": "30 ноември е Международният ден в памет на изчезналите видове, съобщиха от Европейската комисия. Това е денят, в който правим равносметка за видовете ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Nyakoga-sa-bili-tuk-dnes-gi-nyama-Nikoi-ne-e-vizhdal-tezi-zhivotni-v-Bulgariya-ot-desetiletiya-3064553",
+      "title": "Шофьор на камион е пострадал при катастрофата в Прохода на Републиката",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438221-shofyor-na-kamion-e-postradal-pri-katastrofata-v-prohoda-na-republikata",
       "date": "2026-11-30",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "eu"
-    },
-    {
-      "title": "Д-р Георги Езекиев: Хората в самолетите нямат вода и храна, бременна жена припадна...",
-      "desc": "Хората в самолетите нямат вода, нямат храна, не може да си вземеш 7-8 часа. Вчера припадна една бременна жена. Това заяви в интервю за ФОКУС хирургът ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/D-r-Georgi-Ezekiev-Horata-v-samoletite-nyamat-voda-i-hrana-bremenna-zhena-pripadna-3064543",
-      "date": "2026-11-30",
-      "source": "Focus News",
+      "source": "BG ON AIR",
       "lang": "bg",
       "topic": "общи"
     },
@@ -429,33 +465,6 @@
       "title": "Катастрофа затвори Прохода на Републиката",
       "desc": "",
       "url": "https://www.bgonair.bg/a/2-bulgaria/438211-katastrofa-zatvori-prohoda-na-republikata",
-      "date": "2026-11-30",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Шефът на \"Топлофикация София\" отказва да напусне: \"Една оставка няма да възстанови топлоподаването\"",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438210-shefat-na-toplofikatsiya-sofiya-otkazva-da-napusne-edna-ostavka-nyama-da-vazstanovi-toplopodavaneto",
-      "date": "2026-11-30",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Родители излязоха на протест срещу новия шеф на \"Медицински надзор\"",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438207-roditeli-izlyazoha-na-protest-sreshtu-noviya-shef-na-meditsinski-nadzor",
-      "date": "2026-11-30",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Между финансовите рискове и политическите амбиции: накъде върви властта?",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/157-direktno/438206-mezhdu-finansovite-riskove-i-politicheskite-ambitsii-nakade-varvi-vlastta",
       "date": "2026-11-30",
       "source": "BG ON AIR",
       "lang": "bg",
