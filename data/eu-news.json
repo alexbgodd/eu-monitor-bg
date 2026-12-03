@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-02 07:07",
-  "count": 68,
+  "updated": "2026-12-03 07:25",
+  "count": 62,
   "items": [
+    {
+      "title": "Българи с много рядко име празнуват днес, има интересни поверия",
+      "desc": "На 3 декември православната църква почита паметта на свети пророк Софоний и свети свещеномъченик Теодор, архиепископ Александрийски. Св. пророк ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Bulgari-s-mnogo-ryadko-ime-praznuvat-dnes-ima-interesni-poveriya-3066166",
+      "date": "2026-12-03",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "НИМХ публикува прогнозата до края на седмицата",
+      "desc": "Днес ще бъде предимно слънчево с разкъсана висока облачност. Ще духа слаб вятър от запад, в Източна България и по долината на Струма умерен до силен ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/NIMH-publikuva-prognozata-do-kraya-na-sedmicata-3066163",
+      "date": "2026-12-03",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Четири жертви на пътя само за денонощие, осем души са ранени",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438455-chetiri-zhertvi-na-patya-samo-za-denonoshtie-osem-dushi-sa-raneni",
+      "date": "2026-12-03",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "БДЖ отново извън график - 26 влака с нарушения в разписанието от полунощ",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438453-bdzh-otnovo-izvan-grafik-26-vlaka-s-narusheniya-v-razpisanieto-ot-polunosht",
+      "date": "2026-12-03",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Парламентът решава за нови системи срещу дронове и облекчения за бизнеса",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438450-parlamentat-reshava-za-novi-sistemi-sreshtu-dronove-i-oblekcheniya-za-biznesa",
+      "date": "2026-12-03",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "бизнес"
+    },
+    {
+      "title": "Половин метър сняг даде рекордно ранен старт на ски сезона в Банско",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438448-polovin-metar-snyag-dade-rekordno-ranen-start-na-ski-sezona-v-bansko",
+      "date": "2026-12-03",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Проблеми с отоплението затвориха училище в \"Младост\", ученици преминават онлайн",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438444-problemi-s-otoplenieto-zatvoriha-uchilishte-v-mladost-uchenitsi-preminavat-onlayn",
+      "date": "2026-12-03",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "образование"
+    },
+    {
+      "title": "Времето днес, 3 декември: Мразовито утро с температури до минус 17°, през деня ще е слънчево",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438435-vremeto-dnes-3-dekemvri-mrazovito-utro-s-temperaturi-do-minus-17-prez-denya-shte-e-slanchevo",
+      "date": "2026-12-03",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
     {
       "title": "ERC Widening Report: 8% Success, 5% Grant Share - CASRAI",
       "desc": "ERC Widening Report: 8% Success, 5% Grant Share CASRAI",
@@ -12,130 +84,355 @@
       "topic": "eu"
     },
     {
-      "title": "Министър Шишков: Преодоляхме относително добре атмосферните условия",
-      "desc": "Считам, че преодоляхме относително добре атмосферните условия, коментира в ефира на БНТ министърът на регионалното развитие Иван Шишков. ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Ministur-Shishkov-Preodolyahme-otnositelno-dobre-atmosfernite-usloviya-3065631",
+      "title": "European Public Prosecutor’s Office investigates alleged fraud in Bulgaria involving funds intended to employ disadvantaged people - Informat.ro",
+      "desc": "European Public Prosecutor’s Office investigates alleged fraud in Bulgaria involving funds intended to employ disadvantaged people Informat.ro",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRWdyRU9KY0hCT3E1RXkxMUVzd1JlWGFBa2k5RFk0NHdxYUpLUnRPVURhek16bXFEMGZYajc4Rm54MFlhSnZHb19hNHFNZDU1NDVsN0dZZTYxLWJ0XzVqNFp4WjIydTBWMU1uMWRfZVhxUlRka1hEOFQwMjlzWkhSRUxRX3RGUG1VeTFmTFU0aFVhZHNnNmI4RU9uTlYwWV9keXdEclIzbDJERlJxUTFDUVJPLTlBYlFQbXhtd1FhLVdGdThQYUJnMWNTUDB6YTIwN0NqM2lOTGJfX0hISW96d0w5bzdxdklfR3plaUZIWkpWY3Rnbm9GSVNPZG00NTFwVlpN?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News EN",
+      "lang": "en",
+      "topic": "eu"
+    },
+    {
+      "title": "Flutter commits £500,000 to Tech Wings grants for community tech projects - European Gaming",
+      "desc": "Flutter commits £500,000 to Tech Wings grants for community tech projects European Gaming",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmtMMFIzaVZRTjQ1d3UxSjlRM25KWkFsY1NqaGlQb25NY3BtZjdKYm1ZcXVjWWNxdmhpX0dmdHZUUklRb0FtSndWVzBZcWhDcHhRbGhpNWUwSWtJVGUzeFJUNnpOdldMQUk1MU9TRjNrSDY5NnhVYkk1TjhVeEs3Z0xDdjNvNklGR3VhMHpYb25GTXVXenRiTEIzel9kVGctT0JUYQ?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News EN",
+      "lang": "en",
+      "topic": "eu"
+    },
+    {
+      "title": "Bulgaria's Budget Deficit Reaches €5 Billion - Novinite.com",
+      "desc": "Bulgaria's Budget Deficit Reaches €5 Billion Novinite.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGFWdk45NFAyMVlRMjVGMHV2UHBqOFhGd012WGdPLVJ5ejZJb1h3MG9yelc3d2cxVUl4R2VaV2R6S1VYQUZFMUJJYVk5Zk15Rkl3Yk9NU0hVX3RRSWg5MVMwUkNEYWQ1aDkyMjZIenBzNF96MzIwclp0NHRFRW0zMHRSUmtqbnVtT1JwQ3praWlTTEwyVkw0RVJRcw?oc=5",
+      "date": "2026-12-02",
+      "source": "Google News EN",
+      "lang": "en",
+      "topic": "eu"
+    },
+    {
+      "title": "Commission takes stock of EU Agenda for Cities one year after its launch, and announces €62 million for urban innovation",
+      "desc": "European Commission Press release Brussels, 02 Dec 2026 One year after launching the EU Agenda for Cities, Executive Vice-President for Cohesion and Reforms Raffaele Fitto hosts today a high-level event with urban leaders and EU and international partners to take stock of progress and set the next p",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2665",
+      "date": "2026-12-02",
+      "source": "European Commission",
+      "lang": "en",
+      "topic": "eu"
+    },
+    {
+      "title": "Божанов за промените в Закона за обществените поръчки: Това е правилна стъпка, която няма да спре източването на касата, но ще го намали",
+      "desc": "От години предлагаме всички болници, които получават пари от здравната каса, да прилагат Закона за обществените поръчки, вкл. частните болници, които ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Bozhanov-za-promenite-v-Zakona-za-obshtestvenite-poruchki-Tova-e-pravilna-stupka-koyato-nyama-da-spre-iztochvaneto-na-kasata-no-shte-go-namali-3066105",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "социални"
+    },
+    {
+      "title": "Костадин Костадинов: Терзиев трябва не само да подаде оставка, но и да бъде арестуван",
+      "desc": "Лидерът на \"Възраждане\" Костадин Костадинов призова за оставката на кмета на София Васил Терзиев. От \"Възраждане\" поискаха и ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Kostadin-Kostadinov-Terziev-tryabva-ne-samo-da-podade-ostavka-no-i-da-bude-arestuvan-3066089",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общини"
+    },
+    {
+      "title": "Станислав Бачев за конфликта в Иран: Заплахата срещу България е реална и тя не е на един фронт",
+      "desc": "Заплахата на Иран, че ще нанесе удари по американски бази в Европа е реална и вече е напълно обоснована. Тя е част от това, което съм описвал и преди ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Stanislav-Bachev-za-konflikta-v-Iran-Zaplahata-sreshtu-Bulgariya-e-realna-i-tya-ne-e-na-edin-front-3066073",
       "date": "2026-12-02",
       "source": "Focus News",
       "lang": "bg",
       "topic": "общи"
     },
     {
-      "title": "Искат изслушване на двама министри в НС заради случая \"Кайрос\"",
-      "desc": "От \"Възраждане\" ще поискат още тази седмица в Народното събрание заради случая с танкера \"Кайрос\", който вълните отнесоха до ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Iskat-izslushvane-na-dvama-ministri-v-NS-zaradi-sluchaya-Kairos-3065586",
+      "title": "Жълт код за опасен студ в страната: Температурите падат до минус 17° утре",
+      "desc": "Жълт код за ниски температури е обявен на територията на област Видин, Плевен, В.Търново, Русе, Разград, Търговище, Габрово, Ловеч, Пловдив, ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Zhult-kod-za-opasen-stud-v-stranata-Temperaturite-padat-do-minus-17-utre-3066033",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общини"
+    },
+    {
+      "title": "Министерството на енергетиката: Предупредихме СОС още през август за проблемите в \"Топлофикация София\" и риска за отоплението",
+      "desc": "В интерес на обективното информиране на обществото и в духа на конструктивния диалог между институциите Министерството на енергетиката счита за ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Ministerstvoto-na-energetikata-Predupredihme-SOS-oshte-prez-avgust-za-problemite-v-Toplofikaciya-Sofiya-i-riska-za-otoplenieto-3066025",
       "date": "2026-12-02",
       "source": "Focus News",
       "lang": "bg",
       "topic": "общи"
     },
     {
-      "title": "Два товарни влака дерайлираха на различни места в България",
-      "desc": "Два товарни влака дерайлираха на различни места в страната. При инцидентите няма пострадали, но са нанесени сериозни щети по железния път и подвижния ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Dva-tovarni-vlaka-derailiraha-na-razlichni-mesta-v-Bulgariya-3065576",
+      "title": "Борисов с коментар за кризата на летището: Дадохме го на концесионера на \"Мюнхен\", а не на Ицо Шпека от Коньовица",
+      "desc": "Навръх 20-годишния рожден ден на ГЕРБ, лидерът на партията Бойко Борисов посети изненадващо Пловдив, за да провери новото осветление на стадион ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Borisov-s-komentar-za-krizata-na-letishteto-Dadohme-go-na-koncesionera-na-Myunhen-a-ne-na-Ico-Shpeka-ot-Konyovica-3066023",
       "date": "2026-12-02",
       "source": "Focus News",
       "lang": "bg",
       "topic": "общи"
     },
     {
-      "title": "Проф. Георги Рачев: Брутален е студът!",
-      "desc": "Брутален е студът, особено в Софийското поле. Над цялата територия на България тази сутрин температурите са отрицателни, каза пред bTV климатологът ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Prof-Georgi-Rachev-Brutalen-e-studut-3065575",
+      "title": "България заедно с ЕК ще бъде домакин на Среща на върха по темата свързаност този април",
+      "desc": "България заедно с Европейската комисия ще бъде домакин на Среща на върха по темата свързаност в началото на този април. Това заяви президентът Илияна ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Bulgariya-zaedno-s-EKshte-bude-domakin-na-Sreshta-na-vurha-po-temata-svurzanost-tozi-april-3066018",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "eu"
+    },
+    {
+      "title": "Петър Ганев след инцидентите в Марсилия: Ръководството на Левски трябва да поеме отговорността си",
+      "desc": "Мисля, че трябва да бъде понесена отговорност от хората, които носят такава в момента, начело с изпълнителния директор. При положение, че имаш ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Petur-Ganev-sled-incidentite-v-Marsiliya-Rukovodstvoto-na-Levski-tryabva-da-poeme-otgovornostta-si-3066015",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Освободиха заради побой началника на кабинета на министъра на иновациите",
+      "desc": "Началникът на политическия кабинет на министъра на иновациите и растежа Иван Василев - Борис Зайков, е напуснал заеманата от него длъжност. Това ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Osvobodiha-zaradi-poboi-nachalnika-na-kabineta-na-ministura-na-inovaciite-3066006",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Четири държавни психиатрични болници ще бъдат снабдени с животоспасяващ медикамент при свръхдоза",
+      "desc": "Министерството на здравеопазването (МЗ) осигурява 35 000 евро за закупуване на налоксон под формата на назален спрей. Целта е да се намалят смъртните ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Chetiri-durzhavni-psihiatrichni-bolnici-shte-budat-snabdeni-s-zhivotospasyavasht-medikament-pri-svruhdoza-3066001",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "социални"
+    },
+    {
+      "title": "България и Румъния обсъдиха изграждането на съвместен Център за сигурност в Черно море",
+      "desc": "България и Румъния ще изградят Център за сигурност в Черно море във Варна и Констанца с подкрепата на Европейския съюз. Това заяви пред журналисти ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Bulgariya-i-Rumuniya-obsudiha-izgrazhdaneto-na-suvmestenCentur-za-sigurnost-v-Cherno-more-3065999",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "eu"
+    },
+    {
+      "title": "Кузман Илиев за тавана на дълга: Липсата на дефицит не помага, ако политиците харчат прекомерно",
+      "desc": "Темата за това, че България трябва да ограничи трупането на дефицит и дълг, е важна. Тя не е по-важна от темата за това, че България трябва да ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Kuzman-Iliev-za-tavana-na-dulga-Lipsata-na-deficit-ne-pomaga-ako-politicite-harchat-prekomerno-3065997",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "България ще си взаимодейства с Албания в спорта",
+      "desc": "България и Албания подписаха Меморандум за сътрудничество в областта на младежта и спорта, информираха официално от ведомството след среща между ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Bulgariya-shte-si-vzaimodeistva-s-Albaniya-v-sporta-3065985",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "социални"
+    },
+    {
+      "title": "Пулев: INSAIT ще предостави пълно съдействие на компетентните органи, партньорството с държавата ще продължи",
+      "desc": "Получихме нужната увереност от ръководителите на INSAIT, че ще предоставят цялата необходима информация и пълно съдействие – професионално, открито и ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Pulev-INSAIT-shte-predostavi-pulno-sudeistviena-kompetentnite-organi-partnyorstvoto-s-durzhavata-shte-produlzhi-3065979",
       "date": "2026-12-02",
       "source": "Focus News",
       "lang": "bg",
       "topic": "екология"
     },
     {
-      "title": "Празник е!",
-      "desc": "На 2 декември Българската православна църква почита паметта на свети пророк Авакум, преподобни Порфирий Кавсокаливит и преподобните Йоан, Ираклемон, ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Praznik-e-3065570",
+      "title": "ГВА установи пропуски в работата на летището в София, подготвя санкции за отговорните",
+      "desc": "Главна дирекция \"Гражданска въздухоплавателна администрация\" (ГВА) е установила пропуски в работата на различните звена, ангажирани с ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/GVA-ustanovi-propuski-v-rabotata-na-letishteto-v-Sofiya-podgotvya-sankcii-za-otgovornite-3065962",
       "date": "2026-12-02",
       "source": "Focus News",
       "lang": "bg",
       "topic": "общи"
     },
     {
-      "title": "Измериха -18 градуса тази сутрин в България",
-      "desc": "Днес ще е предимно слънчево, но от изток облачността ще се увеличава, над източните райони ще бъде предимно значителна и на отделни места там ще има ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Izmeriha-18-gradusa-tazi-sutrin-v-Bulgariya-3065568",
+      "title": "Сума, недостигана до момента: Митниците разкриха приходите си за годината",
+      "desc": "По предварителни данни приходите, събрани от Агенция \"Митници“ в предпоследния месец на годината, възлизат на 655.3 млн. евро – сума, ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Suma-nedostigana-do-momenta-Mitnicite-razkriha-prihodite-si-za-godinata-3065960",
       "date": "2026-12-02",
       "source": "Focus News",
       "lang": "bg",
       "topic": "общи"
     },
     {
-      "title": "\"Спиди\" обяви как ще работят офисите им покрай Коледа и Нова година",
-      "desc": "От \"Спиди\" обявиха празничното си работно време за коледните и новогодишни празници. Публикуваме го без редакторска намеса: 24.12.2026 ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Spidi-obyavi-kak-shte-rabotyat-ofisite-im-pokrai-Koleda-i-Nova-godina-3065551",
+      "title": "Отстраниха генералния директор на НКЖИ и управителите на БДЖ-\"Пътнически превози\" и БДЖ-\"Товарни превози\"",
+      "desc": "Освободен е генералният директор на Национална компания \"Железопътна инфраструктура“ (НКЖИ) Красимир Шопов. На негово място е назначен ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Otstraniha-generalniya-direktor-na-NKZhI-i-upravitelite-na-BDZh-Putnicheski-prevozi-i-BDZh-Tovarni-prevozi-3065947",
       "date": "2026-12-02",
       "source": "Focus News",
       "lang": "bg",
-      "topic": "общи"
+      "topic": "бизнес"
     },
     {
-      "title": "Юлиян Войнов: Не се очаква драстично увеличение на лихвите, но може да се стигне до намаляване на кредитния ни рейтинг",
-      "desc": "Не се очаква драстично увеличение на лихвите по кредитите в България, въпреки инфлационния натиск и тенденцията към поскъпване на заемите в ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Yuliyan-Voinov-Ne-se-ochakva-drastichno-uvelichenie-na-lihvite-no-mozhe-da-se-stigne-do-namalyavane-na-kreditniya-ni-reiting-3065377",
+      "title": "Социалният министър: Нова мярка за деца в уязвимо положение ще подкрепи близо 13 000 деца 26.5 млн. евро",
+      "desc": "Нова мярка по Програма \"Развитие на човешките ресурси\" за подкрепа на деца в уязвимо положение и семействата им се очаква да бъде обявена в ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Socialniyat-ministur-Nova-myarka-za-deca-v-uyazvimo-polozhenie-shte-podkrepi-blizo13-000-deca265-mln-evro-3065943",
       "date": "2026-12-02",
       "source": "Focus News",
       "lang": "bg",
-      "topic": "общи"
+      "topic": "социални"
     },
     {
-      "title": "Затворени пътища и спрян ферибот заради снега по границата с Румъния",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438339-zatvoreni-patishta-i-spryan-feribot-zaradi-snega-po-granitsata-s-rumaniya",
+      "title": "БЧК: Нараства броят на акциите на ПСС",
+      "desc": "Всички отряди и бази са в готовност за зимния сезон. Планинските спасители призовават за добра подготовка, подходяща екипировка и отговорна оценка на ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/BChK-Narastva-broyat-na-akciite-na-PSS-3065927",
       "date": "2026-12-02",
-      "source": "BG ON AIR",
+      "source": "Focus News",
       "lang": "bg",
-      "topic": "общи"
+      "topic": "туризъм"
     },
     {
-      "title": "Два товарни влака дерайлираха и блокираха железопътния транспорт",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438337-dva-tovarni-vlaka-derayliraha-i-blokiraha-zhelezopatniya-transport",
+      "title": "КЗП призова засегнатите пътници от влаковете да си пазят касовите бележки",
+      "desc": "Всички пътници, пътували на влака Варна - София, закъснял с повече от 4 часа, имат право на обезщетение по силата на Европейския регламент за правата ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/KZP-prizova-zasegnatite-putnici-ot-vlakovete-da-si-pazyat-kasovite-belezhki-3065916",
       "date": "2026-12-02",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Автобус блъсна доставчик на храна във Варна",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438335-avtobus-blasna-dostavchik-na-hrana-vav-varna",
-      "date": "2026-12-02",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Жълт код за студ в цялата страна - измериха минус 18 градуса в Кнежа",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438334-zhalt-kod-za-stud-v-tsyalata-strana-izmeriha-minus-18-gradusa-v-knezha",
-      "date": "2026-12-02",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Европа трябва да постави човешката креативност в центъра на своите амбиции в областта на изкуствения интелект - EPP Group in the European Parliament",
-      "desc": "Европа трябва да постави човешката креативност в центъра на своите амбиции в областта на изкуствения интелект EPP Group in the European Parliament",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc2FXN2tfdVI4ejhyaC0ydE5OdDZ3TWhnOExRZUFUbTFQaU9FUG5abEh1TVBKWDhTVXhCVTBkUWgwYjBtV0ZVemU0R0tyb19qcTZmV1hKUnZnTzRpU1JWdEJVbnA5OFVQMzNka0Q1R3JhQzdMOFBPZnMzMlQwT3NOZG9jUWk1XzBPUWtJbzV2UURmYW9laThQb3BGVVNma0hhRm1vYV9jNnFVMEpCMV9ZME1xck1EV19LNENQTE1QQmVkRWJkNDlfVkVPdnVXWk1sYm5hSHplOGVJQ3NQb1ZZRXVn?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News BG",
+      "source": "Focus News",
       "lang": "bg",
       "topic": "eu"
     },
     {
-      "title": "Agriculture, Climate, Environment, Energy & Food: December 2026 Funding Opportunities (38 new opportunities) - Substack",
-      "desc": "Agriculture, Climate, Environment, Energy & Food: December 2026 Funding Opportunities (38 new opportunities) Substack",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNzBNbEJJRjF1bThmVnczYnVDM1hxeXR6Qkg5UzVXZy1nWG1zcG5IRlhGTkxXMElVUHdral9IdEhiQ1Rsb0E3Y0xqNEFzczNJQjB6aVBVN0JSSVJCdU9Sa290ZkVLQmZleEJ4dGo3STZtakdwU1VHVTZ5emJiamdWRklVVmt3UQ?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News EN",
-      "lang": "en",
+      "title": "Румен Радев и Еди Рама на среща: Подписаха два меморандума, свързаността беше поставена като ключов приоритет",
+      "desc": "България и Албания подписаха два меморандума за разбирателство. Това стана ясно след среща на министър-председателя Румен Радев и албанският му ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Rumen-Radev-i-Edi-Rama-na-sreshta-Podpisaha-dva-memoranduma-svurzanosttabeshe-postavena-kato-klyuchov-prioritet-3065910",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Омбудсманът поиска обезщетения за пътниците в хаоса с полетите на летището в София",
+      "desc": "Омбудсманът Велислава Делчева изпрати препоръка до транспортния министър Георги Пеев и главния директор на \"Гражданска въздухоплавателна ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Ombudsmanut-poiska-obezshteteniya-za-putnicite-v-haosa-s-poletite-na-letishteto-v-Sofiya-3065904",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Въвеждат нова олимпиада по БЕЛ",
+      "desc": "За първи път олимпиада по български език и литература ще бъде създадена за учениците от българските неделни училища зад граница. Това бе обсъдено ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Vuvezhdat-nova-olimpiada-po-BEL-3065903",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "образование"
+    },
+    {
+      "title": "260 млн. лева аванс за АМ \"Хемус\" без готово трасе, Шишков обмисля разваляне на договорите",
+      "desc": "Огромни аванси, платени за строителството на участъци от 4 до 6 на автомагистрала \"Хемус“, без да има готови проекти и утвърдено трасе, са сред ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/260-mln-leva-avans-za-AM-Hemus-bez-gotovo-trase-Shishkov-obmislya-razvalyane-na-dogovorite-3065902",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Шишков обясни причината за обърнатите камиони на АМ \"Тракия\": Авария с цистерна и силен вятър затруднили движението",
+      "desc": "Проблемите с движението по автомагистрала “Тракия“ в района на област Бургас са възникнали след аварирала цистерна, вследствие на което друг ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Shishkov-obyasni-prichinata-za-oburnatite-kamioni-na-AM-Trakiya-Avariya-s-cisterna-i-silen-vyatur-zatrudnili-dvizhenieto-3065888",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "социални"
+    },
+    {
+      "title": "Андрей Сапунджиев: Винаги, когато се напуска жилището трябва да се заключва",
+      "desc": "Винаги, когато се напуска жилището трябва да се заключва. Това каза Андрей Сапунджиев – председател на Националния съюз на ключарите в България и ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Andrei-Sapundzhiev-Vinagi-kogato-se-napuska-zhilishteto-tryabva-da-se-zaklyuchva-3065880",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "\"Институционален блокаж\": \"Прогресивна България\" няма да подкрепи тавана от 1% за годишното увеличение на държавния дълг",
+      "desc": "Предложението на ГЕРБ за ограничаване на годишното увеличение на държавния дълг до 1% от БВП и записването на подобно ограничение в Конституцията е ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Institucionalen-blokazh-Progresivna-Bulgariya-nyama-da-podkrepi-tavana-ot-1-za-godishnoto-uvelichenie-na-durzhavniya-dulg-3065845",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "КЗП прекрати дейността на мним туроператор, предупреждава за ръст на измамите при онлайн пазаруване",
+      "desc": "Комисията за защита на потребителите (КЗП) напомня на гражданите да са особено внимателни при закупуването на стоки, предлагани извън търговски ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/KZP-prekrati-deinostta-na-mnim-turoperator-preduprezhdava-za-rust-na-izmamite-pri-onlain-pazaruvane-3065838",
+      "date": "2026-12-02",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Трима души загинаха в тежка катастрофа във Видинско",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438440-trima-dushi-zaginaha-v-tezhka-katastrofa-vav-vidinsko",
+      "date": "2026-12-02",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Терзиев трябва не само да подаде оставка, но и да бъде арестуван, според Костадинов",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/28-denqt-on-air/438436-terziev-tryabva-ne-samo-da-podade-ostavka-no-i-da-bade-arestuvan-spored-kostadinov",
+      "date": "2026-12-02",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Надя Клисурска поиска санкции за персонала след разкритията за насилие в интерната в Подем",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/28-denqt-on-air/438434-nadya-klisurska-poiska-sanktsii-za-personala-sled-razkritiyata-za-nasilie-v-internata-v-podem",
+      "date": "2026-12-02",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Шефът на АПИ: Директорът на Областното пътно управление в Ямбол е уволнен",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/28-denqt-on-air/438431-shefat-na-api-direktorat-na-oblastnoto-patno-upravlenie-v-yambol-e-uvolnen",
+      "date": "2026-12-02",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общини"
+    },
+    {
+      "title": "Енергийната мрежа е ключова за инвестициите в центрове за данни у нас",
+      "desc": "Бързото развитие на изкуствения интелект поставя световната икономика пред двоен енергиен парадокс - технологията увеличава значително потреблението на електроенергия, но същевременно предоставя инструменти за оптимизиране на разходите и повишаване на ефективността. Европа трябва да инвестира едновр",
+      "url": "https://www.bloombergtv.bg/a/89-chista-energiya/167731-energiynata-mrezha-e-klyuchova-za-investitsiite-v-tsentrove-za-danni-u-nas",
+      "date": "2026-12-02",
+      "source": "Bloomberg TV BG",
+      "lang": "bg",
       "topic": "eu"
+    },
+    {
+      "title": "ББТК: България привлича все по-голям интерес от британския бизнес",
+      "desc": "Британско-българската търговска камара отчита рекорден ръст на членовете си и разширява дейността си в нови градове в България и Великобритания. Двустранната търговия между двете страни е нараснала с 3% и достига 3 млрд., а присъединяването на България към еврозоната и промените в политическата сред",
+      "url": "https://www.bloombergtv.bg/a/17-v-razvitie/167717-bbtk-balgariya-privlicha-vse-po-golyam-interes-ot-britanskiya-biznes",
+      "date": "2026-12-02",
+      "source": "Bloomberg TV BG",
+      "lang": "bg",
+      "topic": "бизнес"
+    },
+    {
+      "title": "Кариера или майчинство: Защо жените все още са изправени пред този избор?",
+      "desc": "Майчинството продължава да бъде пречка пред професионалната реализация на жените в България. 74% от майките смятат, че то затруднява намирането на работа, а над 76% са получавали поне един неуместен личен въпрос по време на интервю,според проучване на JobMama. Липсата на гъвкавост, предразсъдъците н",
+      "url": "https://www.bloombergtv.bg/a/16-biznes-start/167702-kariera-ili-maychinstvo-zashto-zhenite-vse-oshte-sa-izpraveni-pred-tozi-izbor",
+      "date": "2026-12-02",
+      "source": "Bloomberg TV BG",
+      "lang": "bg",
+      "topic": "бизнес"
     },
     {
       "title": "Vodafone gains EU-backed financing to expand African telecoms networks - AOL.com",
@@ -156,27 +453,18 @@
       "topic": "eu"
     },
     {
-      "title": "Bulgarian Universities in European Alliances to Receive National Co-Funding under New Programme - БТА",
-      "desc": "Bulgarian Universities in European Alliances to Receive National Co-Funding under New Programme БТА",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWIyOHU5VEZkd3hSWmhMLVdsOXk2NUJ2VWs0aTd0b3BFQzdLZGFXdFFYM05TRkJybVFMazJaemJEUzUxcTViVWR5VExIWlJsbEN0cU9nVXNMODJoZ1VTMlBSU2pXV05RbVVBdENmOW5PczE3aW5CeDZENFBWeXNpNm4tWUNJbmRrbWtEbDVicGM2QVZ2Y29Jc1F1SFBCOUZCRmgydEhKaWhpQ1pYaTMtNmFJOVB3eWVaMXVvU3RVUnY?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
-      "title": "NOFO: Jean Monnet Network on external policy EU-Canada - fundsforNGOs",
-      "desc": "NOFO: Jean Monnet Network on external policy EU-Canada fundsforNGOs",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcVZnRmVHLWZ4d245X1RyZjNZa0ZlWHFPX2JubmxYeVFMYVBrWTF6RzNyZ01CR3dDTFVwR3paSlEwNWYwc1pqSXFwSGRGcDRhZUNsOF9pcEt5cFhJeF9Fcjh0TzZ3Ykc1UVA5RjJnVmtTbUVKUGRsT1ZRZld1Q0YwUGJHeEswR3NEZEpReU5QZzVDS0hTLXBEbjZITUZnLXNnVlHSAaIBQVVfeXFMUHFWZ0ZlRy1meHduOV9UcmYzWWtGZVhxT19ibm5sWHlRTGFQa1kxekczcmdNQkd3Q0xVcEd6WkpRMDVmMHNaaklxcEhkRnA0YWVDbDhfaXBLeXBYSXhfRXI4dE82d2JHNVFQOUYyZ1ZrU21FSlBkbE9WUWZXdUNGMFBiR3hLMEdzRGRKUXlOUGc1Q0tIUy1wRG42SE1GZy1zZ1ZR?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
       "title": "Call for Applications: Jean Monnet Chair Action for European Union Studies - fundsforNGOs",
       "desc": "Call for Applications: Jean Monnet Chair Action for European Union Studies fundsforNGOs",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLVB4b3RrMHZjU2xFaWppaXlhVVk4MFdnVkcwU2ZyTGFFV05xbG5sZFg5LTk2Ni1wcFBJb0NsbDZvcHA2ajVodFcxdTFwRWVlYk9BdVlwcFpiU0tpMkNNUWkybmFMMENMVTlBbEs3V3FQTEEwdkg1R0ZIUVB5SFY3Z2Nyck5QNmQxbVVNdkhMbTd0c0J4S0NtX1liZjdpWTU1YnFQVV9QLTAwWlVRNzhhMXh5Tm9DdEZUWXZyc9IBvAFBVV95cUxNLVB4b3RrMHZjU2xFaWppaXlhVVk4MFdnVkcwU2ZyTGFFV05xbG5sZFg5LTk2Ni1wcFBJb0NsbDZvcHA2ajVodFcxdTFwRWVlYk9BdVlwcFpiU0tpMkNNUWkybmFMMENMVTlBbEs3V3FQTEEwdkg1R0ZIUVB5SFY3Z2Nyck5QNmQxbVVNdkhMbTd0c0J4S0NtX1liZjdpWTU1YnFQVV9QLTAwWlVRNzhhMXh5Tm9DdEZUWXZycw?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News EN",
+      "lang": "en",
+      "topic": "eu"
+    },
+    {
+      "title": "Bulgarian Universities in European Alliances to Receive National Co-Funding under New Programme - БТА",
+      "desc": "Bulgarian Universities in European Alliances to Receive National Co-Funding under New Programme БТА",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOWIyOHU5VEZkd3hSWmhMLVdsOXk2NUJ2VWs0aTd0b3BFQzdLZGFXdFFYM05TRkJybVFMazJaemJEUzUxcTViVWR5VExIWlJsbEN0cU9nVXNMODJoZ1VTMlBSU2pXV05RbVVBdENmOW5PczE3aW5CeDZENFBWeXNpNm4tWUNJbmRrbWtEbDVicGM2QVZ2Y29Jc1F1SFBCOUZCRmgydEhKaWhpQ1pYaTMtNmFJOVB3eWVaMXVvU3RVUnY?oc=5",
       "date": "2026-12-01",
       "source": "Google News EN",
       "lang": "en",
@@ -201,6 +489,15 @@
       "topic": "eu"
     },
     {
+      "title": "Finance Ministry Expects Slight Improvement in Budget Deficit to 3.8% of GDP in November - БТА",
+      "desc": "Finance Ministry Expects Slight Improvement in Budget Deficit to 3.8% of GDP in November БТА",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSE1GSF95ZWZqeXZOZENnNUl1dW1XcDMtcHVQRmpOajlsQXN3QkJBOGtWbDBlclZFSFpfZHNLTS0tS3AzcUpNM2JfNnJWT2paTWxoTWJyYjJXQ0tfendIZ2dwdm9YaXVDNDlpazRramQ0MFVJUTktZ2dTNjlOLUFiWld4dTBId3lUal9tbEdCZ1YwRGt6MU1GbnRWUkk2Ry1kd2xyUVhIZjV3cWZqaTAzNDJ6WUhVMnFjWUJxQW5Daw?oc=5",
+      "date": "2026-12-01",
+      "source": "Google News EN",
+      "lang": "en",
+      "topic": "eu"
+    },
+    {
       "title": "Call for Proposals: Designing the Ecosystem for Multimodal AI-Driven Prevention and Early Detection of Neurodegenerative Diseases - fundsforNGOs",
       "desc": "Call for Proposals: Designing the Ecosystem for Multimodal AI-Driven Prevention and Early Detection of Neurodegenerative Diseases fundsforNGOs",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQTGFkSlBaVVoxZ0VrLU9xWk0zMUhhblVJSEg4S1JMcDdibkM1bktMM0ptRDJwcGxaZmVockVTUmQ1cHQwVmlLQWR2VWg0RXF3T1F4VGR4VmVLckxRUVpOU1RGM0hQM0Jibl85T0ZMT01RclRBQl9tcmRYZnMtZEw0dmxBMTNzYlVWVG9VaWVvc0hmRDM3Z2VCc2p3X1RjdFNrdDlPeDIzMVptWFROVWl4V2d6M1lkUTJ0WXBPM1RqUzFRdWxtY0NzdTJUZ3FkLXZhQ0hBWGFGSi05OWZMYl9MQUE2WUhCc2hSZURpQ29GbjZzdTBGa2xCRVpqREtoamtNa1RoRHpR0gGGAkFVX3lxTFBMYWRKUFpVWjFnRWstT3FaTTMxSGFuVUlISDhLUkxwN2JuQzVuS0wzSm1EMnBwbFpmZWhyRVNSZDVwdDBWaUtBZHZVaDRFcXdPUXhUZHhWZUtyTFFRWk5TVEYzSFAzQmJuXzlPRkxPTVFyVEFCX21yZFhmcy1kTDR2bEExM3NiVVZUb1VpZW9zSGZEMzdnZUJzandfVGN0U2t0OU94MjMxWm1YVE5VaXhXZ3ozWWRRMnRZcE8zVGpTMVF1bG1jQ3N1MlRncWQtdmFDSEFYYUZKLTk5ZkxiX0xBQTZZSEJzaFJlRGlDb0ZuNnN1MEZrbEJFWmpES2hqa01rVGhEelE?oc=5",
@@ -219,36 +516,9 @@
       "topic": "eu"
     },
     {
-      "title": "Call for EOIs: Jean Monnet Centres of Excellence for European Union Studies - fundsforNGOs",
-      "desc": "Call for EOIs: Jean Monnet Centres of Excellence for European Union Studies fundsforNGOs",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSHBodktaellkNEtTc1g3Z1czTGItOW5EZkFlSTJJVjVmWDRDbFZlOC1MamExT3VnMVdEQzlpcGJaVjNKQ1ZIYW1jN0RUNG1KS2tmSnRXN2djSlB5ZTJFVE9aSDI0eklidDk5NVNNemRtTU1mU0pET1ZuaXpkZWNtcmtjSGgxUjZOY1NSTFhQWWlvSFo5QU80SVBpemxPODNNMEVyRnBDMDRMZjYweG5lZThIbkE2c0ZnbnhHUWxB0gG-AUFVX3lxTFBIcGh2S1p6WWQ0S1NzWDdnVzNMYi05bkRmQWVJMklWNWZYNENsVmU4LUxqYTFPdWcxV0RDOWlwYlpWM0pDVkhhbWM3RFQ0bUpLa2ZKdFc3Z2NKUHllMkVUT1pIMjR6SWJ0OTk1U016ZG1NTWZTSkRPVm5pemRlY21ya2NIaDFSNk5jU1JMWFBZaW9IWjlBTzRJUGl6bE84M00wRXJGcEMwNExmNjB4bmVlOEhuQTZzRmdueEdRbEE?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
       "title": "CFAs: Jean Monnet Networks on internal policy – Strategic autonomy of the European political area – digital and economic independence - fundsforNGOs",
       "desc": "CFAs: Jean Monnet Networks on internal policy – Strategic autonomy of the European political area – digital and economic independence fundsforNGOs",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPOUlsTmZxQWpSSnU1RHdFZlVQajNwbTF2cDFzd2JlajVJejFrUmFTR2tOWjIwel9yWGNESjJtSTEtNndsWV85ODhuVzdBTnhNdFgxNERXbGZ0ZlM5Zkt5aWVhaFBOWXdEMnQ5S2hQNUxENlRHeExvLVZyYXZHWUJsVjlUbXEwem5VT3duVVc0dVc5R3pkZlMwZzNNLXdtaGlMWUFLNFkwaWVVdV9jVktfTEFWQnZVNHZ1RjlpS2NMNEdlbzRyd2dFVUliUVNfVllSNXZ2ZnVkYVAwN1pJR1FmcnpZZ1NrRnRlNkoxWU5BOG5TbW1jN2U3cEVUdl9PNm9oNU5VcFlB0gGGAkFVX3lxTE85SWxOZnFBalJKdTVEd0VmVVBqM3BtMXZwMXN3YmVqNUl6MWtSYVNHa05aMjB6X3JYY0RKMm1JMS02d2xZXzk4OG5XN0FOeE10WDE0RFdsZnRmUzlmS3lpZWFoUE5Zd0QydDlLaFA1TEQ2VEd4TG8tVnJhdkdZQmxWOVRtcTB6blVPd25VVzR1VzlHemRmUzBnM00td21oaUxZQUs0WTBpZVV1X2NWS19MQVZCdlU0dnVGOWlLY0w0R2VvNHJ3Z0VVSWJRU19WWVI1dnZmdWRhUDA3WklHUWZyellnU2tGdGU2SjFZTkE4blNtbWM3ZTdwRVR2X082b2g1TlVwWUE?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
-      "title": "Call for Applications: EU–India Young Leaders Exchange Programme - fundsforNGOs",
-      "desc": "Call for Applications: EU–India Young Leaders Exchange Programme fundsforNGOs",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV2hCSGg0emx4YUg4TUd1eGlscm4tMFo0UDhJb3FYNmFHaWEySFk5OEt5V2lnNjJGSmxwSVFlMk5ROU0zOG9BRldFYTN3R0ctUmxKQzdMekwwRFk0amNJTl9zajVsbFByU3I2UjBuWWtiWnJBeXZaOHJMYUVWS0ZFci0wRkZXU0E2cG5uWVZJcUZYYTNfUjVLcVc0eXM5WEpGTmptUVVkcHpHUG5LZ1hn0gGvAUFVX3lxTE9XaEJIaDR6bHhhSDhNR3V4aWxybi0wWjRQOElvcVg2YUdpYTJIWTk4S3lXaWc2MkZKbHBJUWUyTlE5TTM4b0FGV0VhM3dHRy1SbEpDN0x6TDBEWTRqY0lOX3NqNWxsUHJTcjZSMG5Za2JackF5dlo4ckxhRVZLRkVyLTBGRldTQTZwbm5ZVklxRlhhM19SNUtxVzR5czlYSkZOam1RVWRwekdQbktnWGc?oc=5",
-      "date": "2026-12-01",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
-      "title": "Cash deficit expected to reach €5bn by end of November - BurgasMedia",
-      "desc": "Cash deficit expected to reach €5bn by end of November BurgasMedia",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnhDbmdUV1hkd3B6eE45aEdHdktyMEpkTlFzSnpfNG1OazdUMmxfN2RHVF9MZXpXZ3B3MTVFMTNOclJOdHlxZERJSmRoV3gxRS1ES3hWWUhhMEpjdVBxWGE0Umx0cVhwWjVwdFBaM0lOZmhtYWszUTFad3dtZmdLNVVadnBXRnlDRExCNWVyYU5nQy1SRjFud2ZYZXZOV1VvdTNTWTFKRFh0WU3SAasBQVVfeXFMT0Z4Q25nVFdYZHdwenhOOWhHR3ZLcjBKZE5Rc0p6XzRtTms3VDJsXzdkR1RfTGV6V2dwdzE1RTEzTnJSTnR5cWRESUpkaFd4MUUtREt4VllIYTBKY3VQcVhhNFJsdHFYcFo1cHRQWjNJTmZobWFrM1ExWnd3bWZnSzVVWnZwV0Z5Q0RMQjVlcmFOZ0MtUkYxbndmWGV2TldVb3UzU1kxSkRYdFlN?oc=5",
       "date": "2026-12-01",
       "source": "Google News EN",
       "lang": "en",
@@ -264,265 +534,13 @@
       "topic": "eu"
     },
     {
-      "title": "Remarks by Executive Vice-President Fitto on the 10th Cohesion Report",
-      "desc": "European Commission Speech Brussels, 01 Dec 2026 Good afternoon, First, let me apologise for the delay in presenting this important Report to the press. Unfortunately, I could not be in Strasbourg last week. T...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2655",
+      "title": "Cash deficit expected to reach €5bn by end of November - BurgasMedia",
+      "desc": "Cash deficit expected to reach €5bn by end of November BurgasMedia",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRnhDbmdUV1hkd3B6eE45aEdHdktyMEpkTlFzSnpfNG1OazdUMmxfN2RHVF9MZXpXZ3B3MTVFMTNOclJOdHlxZERJSmRoV3gxRS1ES3hWWUhhMEpjdVBxWGE0Umx0cVhwWjVwdFBaM0lOZmhtYWszUTFad3dtZmdLNVVadnBXRnlDRExCNWVyYU5nQy1SRjFud2ZYZXZOV1VvdTNTWTFKRFh0WU3SAasBQVVfeXFMT0Z4Q25nVFdYZHdwenhOOWhHR3ZLcjBKZE5Rc0p6XzRtTms3VDJsXzdkR1RfTGV6V2dwdzE1RTEzTnJSTnR5cWRESUpkaFd4MUUtREt4VllIYTBKY3VQcVhhNFJsdHFYcFo1cHRQWjNJTmZobWFrM1ExWnd3bWZnSzVVWnZwV0Z5Q0RMQjVlcmFOZ0MtUkYxbndmWGV2TldVb3UzU1kxSkRYdFlN?oc=5",
       "date": "2026-12-01",
-      "source": "European Commission",
+      "source": "Google News EN",
       "lang": "en",
       "topic": "eu"
-    },
-    {
-      "title": "Юлиян Войнов: Една от причините за смъртните случаи от замърсяване на въздуха е неблагоприятната среда по отношение на основните замърсители",
-      "desc": "Две са основните причини страната ни да е на първо място по смъртни случаи от замърсяването на въздуха – първо, ние тръгваме от много висока ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Yuliyan-Voinov-Edna-ot-prichinite-za-smurtnite-sluchai-ot-zamursyavane-na-vuzduha-e-neblagopriyatnata-sreda-po-otnoshenie-na-osnovnite-zamursiteli-3065517",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Проф. Стойчев за регионалното разделение: Географията е силно отмъстителна",
-      "desc": "Географията е изключително отмъстителна. Ако географското пространство функционира срещу определена система, тази система няма да оцелее, просто ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Prof-Stoichev-za-regionalnoto-razdelenie-Geografiyata-e-silno-otmustitelna-3065515",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Бивш спортен министър: Кой ще понесе отговорността, ако настилката на \"Васил Левски\" бъде повредена?",
-      "desc": "Бившият министър на младежта и спорта Иван Пешев от правителство с премиер Росен Желязков изрази сериозни притеснения относно състоянието на тревната ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Bivsh-sporten-ministur-Koi-shte-ponese-otgovornostta-ako-nastilkata-na-Vasil-Levski-bude-povredena-3065498",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Фондация \"Даная\" оспорва твърдението на \"Пирогов\" за извършени триаж и ретриаж на Росен",
-      "desc": "Фондация \"Даная“ оспорва заявеното днес от ръководството на \"Пирогов“, че на 10-годишния Росен са извършени медицински триаж и ретриаж. В ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Fondaciya-Danaya-osporva-tvurdenieto-na-Pirogov-za-izvursheni-triazh-i-retriazh-na-Rosen-3065494",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Задържаха камион с над 65 кг. канабис на Кулата",
-      "desc": "Гранични полицаи задържаха товарен автомобил с над 65 кг. канабис на българо-гръцката граница, съобщават от МВР. В резултат на ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Zadurzhaha-kamion-s-nad-65-kg-kanabis-na-Kulata-3065479",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Христо Господинов: По-важният въпрос е какво съдържат учебниците, а не колко са",
-      "desc": "Преди да се реши дали да има по един учебник за всеки предмет, трябва да се прецени дали съдържанието на учебниците е разбираемо за учениците и ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Hristo-Gospodinov-Po-vazhniyat-vupros-e-kakvo-sudurzhat-uchebnicite-a-ne-kolko-sa-3065474",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "образование"
-    },
-    {
-      "title": "\"Студентски град\" остава без парно най-рано до януари 2027 година",
-      "desc": "Ж.к. \"Студентски град“ остава без парно най-рано до януари 2027 г. Това съобщиха от Район Студентски. Първите по-съществени подобрения в ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Studentski-grad-ostava-bez-parnonai-rano-do-yanuari-2027-godina-3065448",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "образование"
-    },
-    {
-      "title": "Андрей Новаков за многогодишния бюджет на ЕС: ЕК предлага България да получи 22,3 млрд. евро",
-      "desc": "Андрей Новаков за многогодишния бюджет на ЕС: ЕК предлага България да получи 22,3 млрд евро Това, което трябва да знаят хората е, че в рамките на ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Andrei-Novakov-za-mnogogodishniya-byudzhet-na-ES-EK-predlaga-Bulgariya-da-poluchi-22-3-mlrd-evro-3065438",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Министърът на транспорта: До 15 декември очаквам от БДЖ и НКЖИ готови протоколи за взаимодействие при всяка кризисна ситуация!",
-      "desc": "Министърът на транспорта и съобщенията Георги Пеев разпореди на ръководствата на БДЖ и Национална компания \"Железопътна инфраструктура“ до 15 ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Ministurut-na-transporta-Do-15-dekemvri-ochakvam-ot-BDZh-i-NKZhI-gotovi-protokoli-za-vzaimodeistvie-pri-vsyaka-krizisna-situaciya-3065427",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "бизнес"
-    },
-    {
-      "title": "Георг Георгиев: Чрез посегателствата срещу България Русия подкопава интересите на партньорите и съюзниците в ЕС и НАТО",
-      "desc": "Саботажните действия срещу чувствителна комуникационна инфраструктура в България, Полша и Литва, намират поръчителите си в Москва. Това ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Georg-Georgiev-Chrez-posegatelstvata-sreshtu-Bulgariya-Rusiya-podkopava-interesite-na-partnyorite-i-suyuznicite-v-ES-i-NATO-3065417",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общини"
-    },
-    {
-      "title": "Образователният министър: Стартираме срещи и разговори във всички области на страната с представители на бизнеса и професионалните училища",
-      "desc": "Стартираме срещи и разговори във всички области на страната с представители на бизнеса и професионалните училища, за да обвържем по-тясно ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Obrazovatelniyat-ministur-Startirame-sreshti-i-razgovori-vuv-vsichki-oblasti-na-stranata-s-predstaviteli-na-biznesa-i-profesionalnite-uchilishta-3065402",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "бизнес"
-    },
-    {
-      "title": "Катя Ивкова: Подаден е червен код към ЦСМП по случая с 10-годишния Росен от Етрополе",
-      "desc": "Допълнителната проверка, която възложихме ще финализира и ще предостави пълен доклад с протокол до края на тази седмица във връзка със смъртта на ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Katya-Ivkova-Podaden-e-cherven-kodkum-CSMP-po-sluchaya-s-10-godishniya-Rosen-ot-Etropole-3065400",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Приеха на първо четене Закон за по-бърз достъп до електронни услуги в България",
-      "desc": "Народното събрание прие на първо четене проекта на Закон за Европейския портфейл за цифрова самоличност (ЕПЦС), внесен от Министерския съвет. С него ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Prieha-na-purvo-chetene-Zakon-za-po-burz-dostup-do-elektronni-uslugi-v-Bulgariya-3065389",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "eu"
-    },
-    {
-      "title": "Корнелия Нинова за цената на природния газ за декември: Коледен подарък от правителството!",
-      "desc": "Поредното дране на кожи. КЕВР одобри още едно поскъпване на природния газ от 1 декември с нови 11%. И това е без акциз, ДДС, достъп и пренос. Коледен ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Korneliya-Ninova-za-cenata-na-prirodniya-gaz-za-dekemvri-Koleden-podaruk-ot-pravitelstvoto-3065387",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "екология"
-    },
-    {
-      "title": "Радев към Терзиев: Ще помогнем с каквото можем, но виждате какво стана с концесията на летището в София",
-      "desc": "Това са въпроси, които не стоят отсега. Готови сме да окажем обаче съдействие в рамките на закона и там, където имаме съответните правомощия и ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Radev-kum-Terziev-Shte-pomognem-s-kakvoto-mozhem-no-vizhdate-kakvo-stanas-koncesiyata-na-letishteto-v-Sofiya-3065376",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "БАБХ започва ваксинация на лисиците срещу бяс в 23 области у нас",
-      "desc": "От утре, 2 декември 2026 г., Българска агенция по безопасност на храните (БАБХ) стартира извършване на орална ваксинация на лисиците срещу бяс. Тя е ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/BABH-zapochva-vaksinaciya-na-lisicite-sreshtubyas-v-23-oblasti-u-nas-3065374",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общини"
-    },
-    {
-      "title": "КНСБ настоява за спешна среща с Радев утре",
-      "desc": "КНСБ внася предложение за изменение и допълнение на проекта на държавния бюджет за 2027 г., гарантиращо равнопоставеност в политиката по ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/KNSB-nastoyavaza-speshna-sreshta-s-Radev-utre-3065367",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Световен ден за борба със СПИН: Открити са нови 269 лица с ХИВ инфекция у нас",
-      "desc": "Днес, на 1 декември, отбелязваме Световния ден за борба със СПИН. Само за периода от началото на годината до 19 ноември са изследвани приблизително ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Svetoven-den-za-borba-sus-SPIN-Otkriti-sa-novi-269-lica-s-HIV-infekciya-u-nas-3065358",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Божанов: Още от 2021 г. обясняваме, че концесията на Летище София е изключително проблемна",
-      "desc": "“Демократична България“ свиква извънредно заседание на парламентарната комисия по транспорт утре от 16:30 часа заради кризата на летище София. На ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Bozhanov-Oshte-ot-2021-g-obyasnyavame-che-koncesiyata-na-Letishte-Sofiya-e-izklyuchitelno-problemna-3065354",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Горанов обвини властта в унижение на църквата, Петкова поиска още 45,5 млн. евро за общините",
-      "desc": "ГЕРБ-СДС ще предложи промени в проекта на държавния бюджет за 2027 г. между първо и второ четене, с които да бъдат осигурени допълнителни средства за ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Goranov-obvini-vlastta-v-unizhenie-na-curkvata-Petkova-poiska-oshte-45-5-mln-evro-za-obshtinite-3065347",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "НМД след затварянето на интернат в Плевенско заради насилие над деца: Случаят в Подем не е изолиран",
-      "desc": "Национална мрежа за децата (НМД) изказва своите притеснения за поредния случай на насилиe над деца в интернат. \"Деца, настанени по решение на ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/NMD-sled-zatvaryaneto-nainternat-v-Plevensko-zaradi-nasilie-nad-deca-Sluchayat-v-Podem-ne-e-izoliran-3065337",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "\"Спиди\" предупреди клиентите си",
-      "desc": "\"Спиди\" предупреди клиентите си, че са възможни забавяния на пратките им. Причините са свързани с лошите метеорологични условия. ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Spidi-predupredi-klientite-si-3065331",
-      "date": "2026-12-01",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Експерти: Нужни са балансиран бюджет и реформи вместо промени в Конституцията",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/28-denqt-on-air/438326-eksperti-nuzhni-sa-balansiran-byudzhet-i-reformi-vmesto-promeni-v-konstitutsiyata",
-      "date": "2026-12-01",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Тагарев за промените в Закона за отбраната: Не дават нищо ново в Черно море",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/28-denqt-on-air/438325-tagarev-za-promenite-v-zakona-za-otbranata-ne-davat-nishto-novo-v-cherno-more",
-      "date": "2026-12-01",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Общината поиска от държавата 100 млн. евро за неотложни ремонти",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438324-obshtinata-poiska-ot-darzhavata-100-mln-evro-za-neotlozhni-remonti",
-      "date": "2026-12-01",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общини"
-    },
-    {
-      "title": "Кръстев: Организацията на летището не може да се прехвърля върху хендлинг компаниите",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/28-denqt-on-air/438322-krastev-organizatsiyata-na-letishteto-ne-mozhe-da-se-prehvarlya-varhu-hendling-kompaniite",
-      "date": "2026-12-01",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "бизнес"
-    },
-    {
-      "title": "Кой ще плати цената на по-малкото пари за общините в Бюджет 2027?",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/157-direktno/438319-koy-shte-plati-tsenata-na-po-malkoto-pari-za-obshtinite-v-byudzhet-2027",
-      "date": "2026-12-01",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общини"
-    },
-    {
-      "title": "Евростат: 6% инфлация в България през ноември, втори сме в Еврозоната",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438315-evrostat-6-inflatsiya-v-balgariya-prez-noemvri-vtori-sme-v-evrozonata",
-      "date": "2026-12-01",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
     },
     {
       "title": "Устойчивите финанси и AI преначертават бъдещето на висшето образование",
@@ -538,78 +556,6 @@
       "desc": "Два превозвача ще обслужват пътническите железопътни линии в България след влизането в сила на новия договор, като 25% от превозите ще бъдат поети от частния оператор &bdquo;Ивкони Експрес&ldquo;. Предвижда се увеличаване на влаковете с около 13-14%, но недостигът на персонал и неравномерното финанс",
       "url": "https://www.bloombergtv.bg/a/16-biznes-start/167644-chastniyat-prevozvach-vliza-v-zheleznitsite-a-bdzh-e-izpraveno-pred-finansov-risk",
       "date": "2026-12-01",
-      "source": "Bloomberg TV BG",
-      "lang": "bg",
-      "topic": "бизнес"
-    },
-    {
-      "title": "Progress, but not yet a breakthrough - European Research Council (ERC)",
-      "desc": "Progress, but not yet a breakthrough European Research Council (ERC)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcjQ3WFlKa29abWwzXzg0NUFoRUlLRVNVb3h3WXRQalkxSHA3bWhyQzF5elFpRktaV2RJUlVoam5zb25xazAydWoxNXRPQ2dpVlM2MjdOX2toSWlWWUJxdmpwMGZSMkM3TUJYTzBtMkt3YWJCamhjRUI3WW5seXV1RGpRNjNPWkk?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
-      "title": "The life of a farmer in Romania: ‘We’re paying for everything out of our own pockets’ - Voxeurop",
-      "desc": "The life of a farmer in Romania: ‘We’re paying for everything out of our own pockets’ Voxeurop",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kZ1lCdElpeWQ2eGpDbkFaVWZfaTJGZkpQY0RsaDR2VF9KWHlkcGxiTUxtS09QNUx5d2hvQzc5VkdNVHZnZFJLb0FtNlVhRXg0b0pPY3JBdHBNNERMS0ViWG5SWnZtVEQxWmNvbmw2Zw?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
-      "title": "Bulgaria's budget deficit reaches €5.162bn, or 4% of GDP, as of October - BurgasMedia",
-      "desc": "Bulgaria's budget deficit reaches €5.162bn, or 4% of GDP, as of October BurgasMedia",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRF9Yamp6NmpncUNvZ0JvSk9VdndaSldRVkpkaUJnajVYSlpYRkRIU2tLUFhIdjN2SXZiNldoQ1FFSlpWZnNTdW9oMTl5VUdkTDdyQWdHYnBWaXhwSkMyaGJBNTdHWHNBcDNqMWtkeVltRFktYzNsekYyOGZOR3pXT01iMFYyRUhfV3gyTzVwQkVNQlBNVF9EWTVLY0hTdzlMZ2YtT3IzdGxBUXl5RkRJQ9IBsAFBVV95cUxNRF9Yamp6NmpncUNvZ0JvSk9VdndaSldRVkpkaUJnajVYSlpYRkRIU2tLUFhIdjN2SXZiNldoQ1FFSlpWZnNTdW9oMTl5VUdkTDdyQWdHYnBWaXhwSkMyaGJBNTdHWHNBcDNqMWtkeVltRFktYzNsekYyOGZOR3pXT01iMFYyRUhfV3gyTzVwQkVNQlBNVF9EWTVLY0hTdzlMZ2YtT3IzdGxBUXl5RkRJQw?oc=5",
-      "date": "2026-11-30",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
-      "title": "България трупа дълг, без да създава условия за по-висока производителност",
-      "desc": "Бюджет 2027 не предлага необходимите реформи за устойчив икономически растеж, а разчита на повече разходи и нов дълг на фона на отслабваща промишленост. Липсата на политики в подкрепа на бизнеса и непревдидимата данъчна среда може да намалят привлекателността на България за чуждестранните инвеститор",
-      "url": "https://www.bloombergtv.bg/a/17-v-razvitie/167616-balgariya-trupa-dalg-bez-da-sazdava-usloviya-za-po-visoka-proizvoditelnost",
-      "date": "2026-11-30",
-      "source": "Bloomberg TV BG",
-      "lang": "bg",
-      "topic": "eu"
-    },
-    {
-      "title": "Правителството ще бръкне в джоба на банките, а те - във вашия",
-      "desc": "Въвеждането на данък върху свръхпечалбите на банките в България ще доведе до директно отнемане на капитал от сектора, което неизбежно ще ограничи капацитета на кредитните институции да финансират бизнеса и домакинствата. Това коментира банкерът Илиан Георгиев в предаването \"Бизнес старт\" с водещ Хри",
-      "url": "https://www.bloombergtv.bg/a/16-biznes-start/167584-pravitelstvoto-shte-brakne-v-dzhoba-na-bankite-a-te-vav-vashiya",
-      "date": "2026-11-30",
-      "source": "Bloomberg TV BG",
-      "lang": "bg",
-      "topic": "eu"
-    },
-    {
-      "title": "Ботовете не даряват, а светът има нужда от повече човечност",
-      "desc": "Дарителството не се изчерпва с финансовата подкрепа, а може да се изразява в различни жестове - от даряване на дрехи и книги до кръводаряване. Физическите събития продължават да имат важно място в изграждането на общност и насърчаването на личната ангажираност с каузи. Това коментира Любомира Видева",
-      "url": "https://www.bloombergtv.bg/a/16-biznes-start/167581-botovete-ne-daryavat-a-svetat-ima-nuzhda-ot-poveche-chovechnost",
-      "date": "2026-11-30",
-      "source": "Bloomberg TV BG",
-      "lang": "bg",
-      "topic": "бизнес"
-    },
-    {
-      "title": "Размерът има значение: ПИБ се продаде, защото по-трудно намира капитал",
-      "desc": "Придобиването на мажоритарен дял в Първа инвестиционна банка (ПИБ) от гръцката финансова група Eurobank не само пренарежда върха на пазара в България, но и поставя под въпрос устойчивостта на самостоятелния бизнес модел на по-малките кредитни институции. Новото обединение ще концентрира около 80% от",
-      "url": "https://www.bloombergtv.bg/a/16-biznes-start/167582-razmerat-ima-znachenie-pib-se-prodade-zashtoto-po-trudno-namira-kapital",
-      "date": "2026-11-30",
-      "source": "Bloomberg TV BG",
-      "lang": "bg",
-      "topic": "eu"
-    },
-    {
-      "title": "Габровска енергийна общност: Битов абонат избира и договаря цената на тока",
-      "desc": "Поредното отлагане на либерализацията на пазара за електроенергия за битовите потребители отново постави на дневен ред въпроса как домакинствата могат да получат по-голям контрол върху разходите си за енергия. В същото време в България вече се оформят първите практически модели на енергийни общности",
-      "url": "https://www.bloombergtv.bg/a/16-biznes-start/167575-gabrovska-energiyna-obshtnost-bitov-abonat-izbira-i-dogovarya-tsenata-na-toka",
-      "date": "2026-11-30",
       "source": "Bloomberg TV BG",
       "lang": "bg",
       "topic": "бизнес"
