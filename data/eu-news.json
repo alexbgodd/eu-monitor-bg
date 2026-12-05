@@ -1,7 +1,268 @@
 {
-  "updated": "2026-12-04 18:13",
-  "count": 58,
+  "updated": "2026-12-05 15:40",
+  "count": 55,
   "items": [
+    {
+      "title": "Пет държави от ЕС блокират германски план за Украйна - Fakti.bg",
+      "desc": "Пет държави от ЕС блокират германски план за Украйна Fakti.bg",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNEpyVGtoLTRvTGNhbzlRTEFmZkF0eEg1LWdUMGNhcXFaVV9vYVU0ZVp3cmtCZE9HOXR1VVE2ZzF4amowUXBrSS05Y2RTbzFka2wxUGdIV2x6THZNeGVvLUVocGtXMzJjNHFoMzgwYUJ5a2pfX1ZrNVBUTmVYZVJQOE0taGkwTy1rUkxZ?oc=5",
+      "date": "2026-12-05",
+      "source": "Google News BG",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "\"Коперник\": По-високи температури през първото тримесечие на 2027 г. в България, но сценарият остава неясен",
+      "desc": "Сезонната прогноза на европейската програма за наблюдение на климата \"Коперник“ (Copernicus), изготвена на базата на начални данни от 1 ноември ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Kopernik-Po-visoki-temperaturi-prez-purvoto-trimesechie-na-2027-g-v-Bulgariya-no-scenariyat-ostava-neyasen-3067587",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "eu"
+    },
+    {
+      "title": "Димитър Вучев: Всички политически партии сме виновни за кризата с \"Топлофикация София\"",
+      "desc": "\"Топлофикация София“ е удобното оправдание както за държавата, така и за Столичната община, а политическите партии си прехвърлят отговорността ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Dimitur-Vuchev-Vsichki-politicheski-partii-sme-vinovni-za-krizata-s-Toplofikaciya-Sofiya-3067577",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общини"
+    },
+    {
+      "title": "13-годишното момиче, изолирано 10 години, фигурирало в системите на МОН като посещаващо детска градина",
+      "desc": "\"13-годишното момиче, живяло близо 10 години в пълна социална изолация, има два записа в системите на Министерство на образованието и науката - ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/13-godishnoto-momiche-izolirano-10-godini-figuriralo-v-sistemite-na-MON-kato-poseshtavashto-detska-gradina-3067553",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "социални"
+    },
+    {
+      "title": "Петър Ганев: Заплати, кредити, дефицит - защо джобът на българите е част от проблема, който Брюксел отчита",
+      "desc": "Българската икономика от няколко години дава сигнали за прегряване. В оценките на Европейската комисия за макроикономическите дисбаланси страната ни ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Petur-Ganev-Zaplati-krediti-deficit-zashto-dzhobut-na-bulgarite-e-chast-ot-problema-koito-Bryuksel-otchita-3067543",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "eu"
+    },
+    {
+      "title": "Диана Русинова: Готви се поредната манипулация при изясняването на причините, довели до верижната катастрофа на АМ \"Тракия\"!",
+      "desc": "Готви се поредната манипулация при изясняването на причините, довели до верижната катастрофа на АМ \"Тракия\"! Това заяви пътният експерт ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Diana-Rusinova-Gotvi-se-porednata-manipulaciya-pri-izyasnyavaneto-na-prichinite-doveli-do-verizhnata-katastrofa-na-AM-Trakiya--3067507",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "АПИ: Има опасност от заледявания заради ниските температури",
+      "desc": "Пътната обстановка в страната остава зимна, като в отделни участъци има опасност от заледявания заради ниските температури. Републиканските пътища се ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/API-Ima-opasnost-ot-zaledyavaniya-zaradi-niskite-temperaturi-3067504",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Социалният министър разпореди проверка на АСП и ДАЗД за всички тежки случаи, нарушаващи правата на децата",
+      "desc": "Министърът на труда и социалната политика Наталия Ефремова разпореди цялостна проверка от Агенцията за социално подпомагане (АСП) и Държавната ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Socialniyat-ministur-razporedi-proverka-na-ASP-i-DAZD-za-vsichki-tezhki-sluchai-narushavashti-pravata-na-decata-3067483",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "социални"
+    },
+    {
+      "title": "Никулден излиза все по-солено? Ето колко ще ни струва трапезата за празника",
+      "desc": "В навечерието на Никулден един от основните въпроси пред домакинствата е колко ще трябва да отделят за риба и морски дарове. Ето какво показва ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Nikulden-izliza-vse-po-soleno-Eto-kolko-shte-ni-struva-trapezata-za-praznika-3067475",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "туризъм"
+    },
+    {
+      "title": "Проф. Ананиев: Тръбите на \"Топлофикация\" са като жп инфраструктурата – не може 50 години да ги държиш без поддръжка",
+      "desc": "Железопътната инфраструктура в България е в ужасно състояние – може би най-лошото в Европейския съюз, а системата в момента се е разпаднала. ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Prof-Ananiev-Trubite-na-Toplofikaciya-sa-kato-zhp-infrastrukturata-ne-mozhe-50-godini-da-gi-durzhish-bez-poddruzhka-3067430",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "eu"
+    },
+    {
+      "title": "БДЖ подарява 30 билета за пътуване с ретро влак",
+      "desc": "БДЖ ще отбележи 100 години от потеглянето на първия влак по теснолинейката със специално организирано пътуване с ретро вагони по теснопътната линия ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/BDZh-podaryava-30-bileta-za-putuvane-s-retro-vlak-3067425",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Омбудсманът за 13-годишното момиче, държано в изолация: Невидимо дете за държавата",
+      "desc": "Случаят с 13-годишното момиче от София, което 10 години е живяло изолирано от обществото без достъп до образование и адекватна медицинска грижа, ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Ombudsmanut-za-13-godishnoto-momiche-durzhano-v-izolaciya-Nevidimo-dete-za-durzhavata-3067423",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "образование"
+    },
+    {
+      "title": "Д-р Йордан Господинов: Почистеният шаран е около 5 евро, но много търговци могат да спекулират",
+      "desc": "Тази година ще посрещнем Никулден за първи път с цени в евро. В големите търговски вериги почистеният шаран се предлага за около 5 евро, като подобни ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/D-r-Iordan-Gospodinov-Pochisteniyat-sharan-e-okolo-5-evro-no-mnogo-turgovci-mogat-da-spekulirat-3067387",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Онлайн магазин мами клиенти след обещания за до 95% намаление",
+      "desc": "Жена плати 194,89 евро за четири артикула, които не пристигат, а търговецът не &#1117; връща парите Поне десетки са измамените от фалшивия ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Onlain-magazin-mami-klienti-sled-obeshtaniya-za-do-95-namalenie-3067369",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Евродепутатът Станислав Стоянов предупреди за опасността от фалити и загуба на хиляди работни места в Черноморския регион",
+      "desc": "Опасността от фалити на предприятия и загуба на работни места в черноморските региони на България и Румъния вследствие на войната в Украйна постави ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Evrodeputatut-Stanislav-Stoyanov-predupredi-za-opasnostta-ot-faliti-i-zaguba-na-hilyadi-rabotni-mesta-v-Chernomorskiya-region-3067340",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "туризъм"
+    },
+    {
+      "title": "\"Варвара вари, Сава пече, Никола гости посреща\": Почитаме свети Сава Освещени",
+      "desc": "На 5 декември вярващите честват празника на Свети Сава Осветени. Празникът обаче се свързва със Света Сава – представяна като сестра на Света Варвара ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Varvara-vari-Sava-peche-Nikola-gosti-posreshta-Pochitame-sveti-Sava-Osveshteni-3067305",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Студена събота с температури между минус 1 и 4 градуса",
+      "desc": "Днес в Източна България ще духа умерен до силен север-североизточен вятър и с него ще нахлува студен въздух. Облачността ще бъде предимно значителна ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Studena-subota-s-temperaturi-mezhdu-minus-1-i-4-gradusa-3067293",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Николай Василев: За 6 месеца правителството прие два бюджета с дефицити общо към 10%, дългът се качва рязко всяка година",
+      "desc": "\"Прогресивна България“, без да ги обиждам, са левичари, популисти, и социалисти, то това не е някаква изненада. Те не искат никой да им казва да ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Nikolai-Vasilev-Za-6-meseca-pravitelstvoto-prie-dva-byudzheta-s-deficiti-obshto-kum-10-dulgut-se-kachva-ryazko-vsyaka-godina-3067233",
+      "date": "2026-12-05",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "социални"
+    },
+    {
+      "title": "Вълчев разпореди проверка за 13-годишното момиче в изолация, имало е 2 записа за детска градина",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438724-valchev-razporedi-proverka-za-13-godishnoto-momiche-v-izolatsiya-imalo-e-2-zapisa-za-detska-gradina",
+      "date": "2026-12-05",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "образование"
+    },
+    {
+      "title": "Call Sofia вече приема жалби за студени радиатори, течове и липса на топла вода",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438718-call-sofia-veche-priema-zhalbi-za-studeni-radiatori-techove-i-lipsa-na-topla-voda",
+      "date": "2026-12-05",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Министър Ефремова разпореди проверки за пропуски в системата за закрила на децата",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438707-ministar-efremova-razporedi-proverki-za-propuski-v-sistemata-za-zakrila-na-detsata",
+      "date": "2026-12-05",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Бензинът поевтиня с 10% за месец, дизелът с 8%, каза Светослав Бенчев",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/203-moneybg/438694-benzinat-poevtinya-s-10-za-mesets-dizelat-s-8-kaza-svetoslav-benchev",
+      "date": "2026-12-05",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Дълговете на България през годините и процесите днес",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/221-golemite-posleditsi/438693-dalgovete-na-balgariya-prez-godinite-i-protsesite-dnes",
+      "date": "2026-12-05",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Проходими са магистралите в страната, обработката срещу заледяване продължава",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438691-prohodimi-sa-magistralite-v-stranata-obrabotkata-sreshtu-zaledyavane-prodalzhava",
+      "date": "2026-12-05",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Трима ранени при масово сбиване в заведение в Севлиево",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438689-trima-raneni-pri-masovo-sbivane-v-zavedenie-v-sevlievo",
+      "date": "2026-12-05",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Окончателни анализи потвърдиха, че тленните останки са на цар Самуил",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438688-okonchatelni-analizi-potvardiha-che-tlennite-ostanki-sa-na-tsar-samuil",
+      "date": "2026-12-05",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Вирус срещу бактерии: За първи път лекуват пациент с бактериофаг, разработен с AI",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/219-balgariya-sutrin-v-sabota-i-nedelya/438687-virus-sreshtu-bakterii-za-parvi-pat-lekuvat-patsient-s-bakteriofag-razraboten-s-ai",
+      "date": "2026-12-05",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Времето днес, 5 декември: Студен въздух обхваща страната, температурите падат до минус 1°",
+      "desc": "",
+      "url": "https://www.bgonair.bg/a/2-bulgaria/438679-vremeto-dnes-5-dekemvri-studen-vazduh-obhvashta-stranata-temperaturite-padat-do-minus-1",
+      "date": "2026-12-05",
+      "source": "BG ON AIR",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Българската икономика прегрява: Водят ли дисбалансите и дефицитът към криза",
+      "desc": "Българската икономика от няколко години дава сигнали за прегряване, пише Петър Ганев в свой анализ за Института за пазарна икономика. В оценките на Европейската комисия за макроикономическите дисбаланси страната ни има два индикатора, по които свети в червено през целия период след пандемията. Едини",
+      "url": "https://www.bloombergtv.bg/a/4-analizi/167856-balgarskata-ikonomika-pregryava-vodyat-li-disbalansite-i-defitsitat-kam-kriza",
+      "date": "2026-12-05",
+      "source": "Bloomberg TV BG",
+      "lang": "bg",
+      "topic": "eu"
+    },
     {
       "title": "БЮДЖЕТ 2027: ПП предлага 660 евро майчинство и по-високи заплати за медиците - News24sofia.eu",
       "desc": "БЮДЖЕТ 2027: ПП предлага 660 евро майчинство и по-високи заплати за медиците News24sofia.eu",
@@ -21,6 +282,15 @@
       "topic": "eu"
     },
     {
+      "title": "Open Call: Transatlantic Policy Partnership and Think Tank Initiative (US) - fundsforNGOs - Grants and Resources for Sustainability",
+      "desc": "Open Call: Transatlantic Policy Partnership and Think Tank Initiative (US) fundsforNGOs - Grants and Resources for Sustainability",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQak0tN1ZZajhKVnl0MlhHSGFfZEdxMlJyLWdWSm1rQy1OSnktZjcwbGtnako3Ykh5ME9tX01vSkhKcVgxT21pWkhiWGo0MDM0ZUlVMWhwbFFqNlloeTdCbjdyWVE0VFBoY2xLY0ZxV2hVVmxmYkpZY1NlMWtrQjdKdUVLZVpuclNDTk5UYXNMZVZFY1dGdC1SdzlER2EtQWdGZVhxS010V0FZMUpWOFhWLVVJSdIBuAFBVV95cUxPUUs0aHctbWM3MXBSbmdVUWs5cVFWOE1CNFlQTFg5Mk1nX3hKRE5RMXVvNW5sdllHZ2JFbm05V0lJdVNTVl9sM3hCY0JQSVVYejFtM1BEN0tWWFFpYWFDbC1EVGNZMlR5a2JCODdNVzV4QjNNeXNkR3RKZTgxcmVzQktPTElGUE1IYmxMT08yd051UXZJTEdybnNxaUxEdlkyOXJSWFdzUWM5ZUhFVTlpS3hCVVhfQXVS?oc=5",
+      "date": "2026-12-04",
+      "source": "Google News EN",
+      "lang": "en",
+      "topic": "eu"
+    },
+    {
       "title": "Call for Proposals: Continued Implementation and Sustainability of the Inter-Specialty Cancer Training Programme - fundsforNGOs - Grants and Resources for Sustainability",
       "desc": "Call for Proposals: Continued Implementation and Sustainability of the Inter-Specialty Cancer Training Programme fundsforNGOs - Grants and Resources for Sustainability",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTDNNSkd3d2l3aE8zdE5Eck9lMjJCcURlT3hQUy00cjFQcGpHc0s4M2lER3pQakFpcVQzTFdac2J2Qklrb0RmclFDbWpGYXE4WnVFcWtyNm9YekdaWjhPejBDLW5XRXB6cldFWXh1anlGSWllZl9YdG5XV0VPMGwzTlMxV0RaQllJSExXTi02OS1QZWlieE53UTVSR09yRzhvNEF4SDdxVlJTbVE2ajVBemFhTjBqYi13TjJsa3ZwRVh2Qkh5VE5hR05XM1hhUllNdGQ0Um45bWlQbGJVTmdKajNfSF9HNm5jUGx3WHRORdIB7wFBVV95cUxNTDNNSkd3d2l3aE8zdE5Eck9lMjJCcURlT3hQUy00cjFQcGpHc0s4M2lER3pQakFpcVQzTFdac2J2Qklrb0RmclFDbWpGYXE4WnVFcWtyNm9YekdaWjhPejBDLW5XRXB6cldFWXh1anlGSWllZl9YdG5XV0VPMGwzTlMxV0RaQllJSExXTi02OS1QZWlieE53UTVSR09yRzhvNEF4SDdxVlJTbVE2ajVBemFhTjBqYi13TjJsa3ZwRVh2Qkh5VE5hR05XM1hhUllNdGQ0Um45bWlQbGJVTmdKajNfSF9HNm5jUGx3WHRORQ?oc=5",
@@ -28,6 +298,69 @@
       "source": "Google News EN",
       "lang": "en",
       "topic": "eu"
+    },
+    {
+      "title": "Ваня Григорова за кризата с \"Топлофикация София\": Всички знаехме какво ще се случи",
+      "desc": "\"Неадекватното обновяване на инфраструктурата през годините и липсата на финансиране за необходимите ремонти през последните 3 години са сред ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Vanya-Grigorova-za-krizata-s-Toplofikaciya-Sofiya-Vsichki-znaehme-kakvo-shte-se-sluchi-3067263",
+      "date": "2026-12-04",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общини"
+    },
+    {
+      "title": "Румен Радев връчи наградата \"Св. Паисий Хилендарски\" на съпругата на Вежди Рашидов",
+      "desc": "Премиерът Румен Радев връчи годишната държавна награда \"Св. Паисий Хилендарски“ за 2026 г. на съпругата на Вежди Рашидов – д-р Снежана ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Rumen-Radev-vruchi-nagradata-Sv-Paisii-Hilendarski-na-suprugata-na-Vezhdi-Rashidov-3067246",
+      "date": "2026-12-04",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Управителят на БНБ: Приписването на високите цени изцяло на еврото обслужва определен тип политическа пропаганда",
+      "desc": "\"Приписването на високите цени изцяло на еврото обслужва определен тип политическа пропаганда. От гледна точка на ефективността на ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Upravitelyat-na-BNB-Pripisvaneto-na-visokite-ceni-izcyalo-na-evroto-obsluzhva-opredelen-tip-politicheska-propaganda-3067240",
+      "date": "2026-12-04",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Любомир Кючуков: ЕС е предоставил 235 милиарда евро на Украйна от началото на войната",
+      "desc": "От началото на войната в Украйна досега Европейският съюз е предоставил 235 милиарда евро на Украйна както за оръжие, така и за попълване на бюджета ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Lyubomir-Kyuchukov-ES-e-predostavil-235-miliarda-evro-na-Ukraina-ot-nachaloto-na-voinata-3067234",
+      "date": "2026-12-04",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "eu"
+    },
+    {
+      "title": "Писателката Антоанета Титянова: Българинът не познава България такава, каквато е",
+      "desc": "\"За съжаление българинът не познава България такава, каквато е. Много често ние така се заглеждаме по чуждото, а България е уникална от ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Pisatelkata-Antoaneta-Tityanova-Bulgarinut-ne-poznava-Bulgariya-takava-kakvato-e-3067230",
+      "date": "2026-12-04",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Божидар Божанов: Радев бързо се превръща в късния Борисов",
+      "desc": "Съпредседателят на \"Демократична България\" Божидар Божанов разкритикува премиера Румен Радев. Както стана ясно днес, министър-председателят ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Bozhidar-Bozhanov-Radev-burzo-se-prevrushta-v-kusniya-Borisov-3067217",
+      "date": "2026-12-04",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "общи"
+    },
+    {
+      "title": "Владимир Владимиров: БДЖ е дружество във фалит, проблемна компания",
+      "desc": "Аз бих определил състоянието на БДЖ като финансов колапс. Това констатира доктор Владимир Владимиров, бивш изпълнителен директор на холдинг БДЖ, в ...",
+      "url": "https://www.focus-news.net/novini/Bylgaria/Vladimir-Vladimirov-BDZh-e-druzhestvo-vuv-falit-problemna-kompaniya-3067212",
+      "date": "2026-12-04",
+      "source": "Focus News",
+      "lang": "bg",
+      "topic": "бизнес"
     },
     {
       "title": "Значителен ръст на битовото потребление на ток през първите месеци на есенно-зимния сезон",
@@ -58,7 +391,7 @@
     },
     {
       "title": "Борисов към Терзиев: Четири години не разбра, че трябва да прави ремонти, вместо това излиза и се оправдава",
-      "desc": "Четири зими Терзиев не разбра, че има \"Топлофикация\". И вече на четвъртата му година като кмет, когато стана този проблем, излиза и се ...",
+      "desc": "Четири зими Терзиев не разбра, че има \"Топлофикация\". И вече на четвъртата му година, като кмет, когато стана този проблем, излиза и се ...",
       "url": "https://www.focus-news.net/novini/Bylgaria/Borisov-kum-Terziev-Chetiri-godini-ne-razbra-che-tryabva-da-pravi-remonti-vmesto-tova-izliza-i-se-opravdava-3067154",
       "date": "2026-12-04",
       "source": "Focus News",
@@ -82,312 +415,6 @@
       "source": "Focus News",
       "lang": "bg",
       "topic": "общи"
-    },
-    {
-      "title": "КЗК започва подбор на външни специалисти в изпълнение на препоръка на ОИСР",
-      "desc": "Комисията за защита на конкуренцията започва подбор на външни специалисти за участие в проучвания по производства пред антимонополния орган в ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/KZK-zapochva-podbor-na-vunshni-specialisti-v-izpulnenie-na-preporuka-na-OISR-3067115",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "\"Социално подпомагане\" – Люлин за 13-годишното дете, живяло в изолация: Състоянието му се подобрява, няма опасност за живота",
-      "desc": "Детето не е било прието в животозастрашаващо състояние. Прието е в увредено състояние, но към момента има подобрение и е стартирана процедура по ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Socialno-podpomagane-Lyulin-za-13-godishnoto-dete-zhivyalo-v-izolaciya-Sustoyanieto-mu-se-podobryava-nyama-opasnost-za-zhivota-3067112",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "Терзиев отговори на Борисов: Двайсет години приключва всяка тема за неговата отговорност с \"Я, това щъркели ли са\"!",
-      "desc": "Системата \"Щъркел в небето\". Много е удобно в разговор за проблемите на София да пропускаш въпросите за собствената си отговорност през ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Terziev-otgovori-na-Borisov-Dvaiset-godini-priklyuchva-vsyaka-tema-za-negovata-otgovornost-s-Ya-tova-shturkeli-li-sa--3067106",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Повече отговорност и сигнализиране: БДЖ с апел към своите клиенти",
-      "desc": "БДЖ отправи призив към своите пътници. От дружеството апелират за повече отговорност, бивайки провокирани от поредния случай на \"недобросъвестно ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Poveche-otgovornost-i-signalizirane-BDZh-s-apel-kum-svoite-klienti-3067083",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Над 109 хил. безплатни винетки за хора с увреждания изтичат в първите месеци на 2027 г.",
-      "desc": "В първите три месеца на 2027 г. изтича валидността на 109 381 винетки, отпуснати чрез Агенцията за социално подпомагане на хора с увреждания. Общият ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Nad-109-hil-bezplatni-vinetki-za-hora-s-uvrezhdaniya-iztichat-v-purvite-meseci-na-2027-g-3067075",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "Майката на 13-годишното дете, живяло в изолация: Грижила съм се за нея, както съм преценила за най-правилно",
-      "desc": "Има и компетентни органи, които в момента се занимават. Това каза пред журналисти майката на 13-годишното момиче от столичния квартал \"Люлин“, ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Maikata-na-13-godishnoto-dete-zhivyalo-v-izolaciya-Grizhila-sum-se-za-neya-kakto-sum-precenila-za-nai-pravilno-3067074",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Огнян Тодоров, СБМ: Има голяма неравнопоставеност между секторите в сферата на културата",
-      "desc": "Природонаучният музей в Пловдив е рекордьор по приходи и тази година и продължава да се развива, независимо от проблемите с бюджета в държавата. ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Ognyan-Todorov-SBM-Ima-golyama-neravnopostavenost-mezhdu-sektorite-v-sferata-na-kulturata-3067043",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "култура"
-    },
-    {
-      "title": "Омбудсманът за 13-годишното момиче, живяло в изолация: Детето се е хранило само със солети една година, личният лекар е отказал да го посещава",
-      "desc": "13-годишното момиченце се е хранило една година само със солети, тежи едва 18 кг и не е напускало дома си близо 10 години. Това заяви омбудсманът ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Ombudsmanutza-13-godishnoto-momiche-zhivyalo-v-izolaciya-Deteto-se-e-hranilo-samo-sus-soleti-edna-godina-lichniyat-lekar-e-otkazal-da-go-poseshtava-3067032",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Министърът на правосъдието сезира главния прокурор заради държаното в изолация момиче",
-      "desc": "Министърът на правосъдието Николай Найденов сезира прокуратурата за случая с 13-годишното дете, живяло десет години в изолация. То прието в болница ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Ministurut-na-pravosudieto-sezira-glavniya-prokuror-zaradi-durzhanoto-v-izolaciya-momiche-3067023",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "Десислава Петрова е определена за говорител на главния прокурор",
-      "desc": "Прокурор Десислава Петрова е определена за говорител на главния прокурор, считано от днес, 04.12.2026 г. Прокурор Петрова e доктор по наказателен ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Desislava-Petrova-e-opredelena-za-govoritel-na-glavniya-prokuror-3067022",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "НМД: Случаят с 13-годишното момиче в София е тежко проявление на дългогодишната криза в системата за закрила",
-      "desc": "Как е възможно едно дете да прекара десет години в социална изолация, без достъп до образование, здравеопазване и пълноценна грижа – без отговорните ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/NMD-Sluchayat-s-13-godishnoto-momiche-v-Sofiya-e-tezhko-proyavlenie-na-dulgogodishnata-kriza-v-sistemata-za-zakrila-3067021",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "Белобрадова след случая с 13-годишното момиче, живяло в изолация: Искаме свикване на съвместно заседание на Комисията по образование и наука и Комисията по труд и социална и демографска политика",
-      "desc": "Институциите са били уведомени и нищо не са направили. Затова искаме свикване на съвместно заседание на Комисията по образование и наука и Комисията ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Belobradova-sled-sluchaya-s-13-godishnoto-momiche-zhivyalo-v-izolaciya-Iskame-svikvane-na-suvmestno-zasedanie-na-Komisiyata-po-obrazovanie-i-nauka-i-Komisiyata-po-trud-i-socialna-i-demografska-politika-3067016",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "социални"
-    },
-    {
-      "title": "Армията се включва в помощ на \"Топлофикация-София\" за отстраняването на авариите",
-      "desc": "Сили и средства от Българската армия оказват помощ за отстраняване на авариите по топлопреносната мрежа в София. Информацията съобщиха за ФОКУС от ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Armiyata-se-vklyuchva-v-pomosht-na-Toplofikaciya-Sofiya-za-otstranyavaneto-na-avariite-3067000",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Румен Радев не се появи на блиц контрола, опозицията го атакува",
-      "desc": "Премиерът Румен Радев не се яви на днешния блицконтрол в Народното събрание, което предизвика остра реакция от страна на опозицията. Вместо ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Rumen-Radev-ne-se-poyavi-na-blic-kontrola-opoziciyata-go-atakuva-3066991",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Правителството предлага ген. Красимир Кънев за началник на отбраната",
-      "desc": "Министерският съвет предлага на президента Илияна Йотова да издаде указ за назначаването на генерал-лейтенант Красимир Кънев на длъжността началник ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Pravitelstvoto-predlaga-gen-Krasimir-Kunev-za-nachalnik-na-otbranata-3066981",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Започват засилени проверки в зимните курорти за безопасността на храните",
-      "desc": "Българската агенция по безопасност на храните (БАБХ) започва засилени проверки във връзка с настъпващия зимен туристически сезон. Проверките ще ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Zapochvat-zasileni-proverki-v-zimnite-kurorti-za-bezopasnostta-na-hranite-3066971",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "туризъм"
-    },
-    {
-      "title": "Омбудсманът: Недопустимо е \"Топлофикация София\" да начислява пълни прогнозни сметки на гражданите без парно и топла вода",
-      "desc": "Омбудсманът Велислава Делчева настоя \"Топлофикация София“ да коригира прогнозните сметки за ноември на гражданите с прекъснато или некачествено ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Ombudsmanut-Nedopustimo-e-Toplofikaciya-Sofiya-da-nachislyava-pulni-prognozni-smetki-na-grazhdanite-bez-parno-i-topla-voda-3066960",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Заради хаоса на летището в София: Шефката на ГВА подаде оставка",
-      "desc": "Главният директор на Главна дирекция \"Гражданска въздухоплавателна администрация“ Анелия Маринова депозира оставката си. Това е израз на ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Zaradi-haosa-na-letishteto-v-Sofiya-Shefkata-na-GVA-podade-ostavka-3066952",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Удостояват Вежди Рашидов с държавната награда \"Св. Паисий Хилендарски\"",
-      "desc": "Министър-председателят Румен Радев ще връчи годишната държавна награда \"Св. Паисий Хилендарски“ за 2026 г. Отличието ще приеме д-р Снежана ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Udostoyavat-Vezhdi-Rashidov-s-durzhavnata-nagrada-Sv-Paisii-Hilendarski-3066946",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Министър Пеев: Концесионерът на летище София трябва да възстанови плащанията по договора и да подобри управлението",
-      "desc": "Министърът на транспорта и съобщенията Георги Пеев изиска от концесионера на летище \"Васил Левски“ – София да възстанови плащанията по ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Ministur-Peev-Koncesionerut-na-letishte-Sofiya-tryabva-da-vuzstanovi-plashtaniyata-po-dogovora-i-da-podobri-upravlenieto-3066940",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "АКФ: Държавната \"Автомагистрали\" разполага с две машини за ремонт на мантинелите в цяла България",
-      "desc": "Само с две машини за набиване на колчета разполага държавната \"Автомагистрали“ за ремонта на мантинелите в цяла България по инхаус договора с ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/AKF-Durzhavnata-Avtomagistrali-razpolaga-s-dve-mashini-za-remont-na-mantinelite-v-cyala-Bulgariya-3066924",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "МОН планира трайно алтернативно отопление за училищата, зависими от кризата в \"Топлофикация - София\"",
-      "desc": "Министерството на образованието и науката обсъжда възможности за трайно преминаване на засегнатите от кризата с топлоподаването учебни заведения в ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/MON-planira-traino-alternativno-otoplenie-za-uchilishtata-zavisimi-ot-krizata-v-Toplofikaciya-Sofiya-3066917",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "образование"
-    },
-    {
-      "title": "\"Закрила на детето\": Още преди около година в чат приложението ни е постъпил сигнал от близък на семейството за 13-годишното момиче, държано в изолация близо 10 години",
-      "desc": "Още преди около година в чат приложението на Държавната агенция за закрила на детето (ДАЗД) е постъпил сигнал от близък на семейството за ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Zakrila-na-deteto-Oshte-predi-okolo-godina-v-chat-prilozhenieto-ni-e-postupil-signal-ot-blizuk-na-semeistvoto-za-13-godishnoto-momiche-durzhano-v-izolaciya-blizo-10-godini-3066906",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Димитър Русков: Управляващите в Скопие поддържат устойчивото внушение, че България спира европейското бъдеще на страната",
-      "desc": "Дезинформацията в отношенията между България и Република Северна Македония (РСМ) идва директно от върховете на властта в Скопие и служи за прикриване ...",
-      "url": "https://www.focus-news.net/novini/Bylgaria/Dimitur-Ruskov-Upravlyavashtite-v-Skopie-poddurzhat-ustoichivoto-vnushenie-che-Bulgariya-spira-evropeiskoto-budeshte-na-stranata-3066891",
-      "date": "2026-12-04",
-      "source": "Focus News",
-      "lang": "bg",
-      "topic": "eu"
-    },
-    {
-      "title": "Борисов: Радев и Терзиев за царете на оправданията, гордея се какво съм направил в София",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438653-borisov-radev-i-terziev-za-tsarete-na-opravdaniyata-gordeya-se-kakvo-sam-napravil-v-sofiya",
-      "date": "2026-12-04",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Съпругата на Вежди Рашидов прие държавната награда за приноса му към изкуството",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438652-saprugata-na-vezhdi-rashidov-prie-darzhavnata-nagrada-za-prinosa-mu-kam-izkustvoto",
-      "date": "2026-12-04",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "култура"
-    },
-    {
-      "title": "Над 72 аварии са отстранени в София за 5 дни, около 4% от абонатните станции остават без парно",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438651-nad-72-avarii-sa-otstraneni-v-sofiya-za-5-dni-okolo-4-ot-abonatnite-stantsii-ostavat-bez-parno",
-      "date": "2026-12-04",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "\"Ще ви обясня, но не сега\": Проговори майката на държаното 10 години в изолация момиче",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438650-shte-vi-obyasnya-no-ne-sega-progovori-maykata-na-darzhanoto-10-godini-v-izolatsiya-momiche",
-      "date": "2026-12-04",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Рязък скок в потреблението на ток от началото на отоплителния сезон",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438649-ryazak-skok-v-potreblenieto-na-tok-ot-nachaloto-na-otoplitelniya-sezon",
-      "date": "2026-12-04",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Снегопочистващата техника остава на терен в София заради очакваното застудяване",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438648-snegopochistvashtata-tehnika-ostava-na-teren-v-sofiya-zaradi-ochakvanoto-zastudyavane",
-      "date": "2026-12-04",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Храни на пода сред гризачи и мъртви животни, БАБХ разкри нерегламентирано производство в Сливен",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438646-hrani-na-poda-sred-grizachi-i-martvi-zhivotni-babh-razkri-nereglamentirano-proizvodstvo-v-sliven",
-      "date": "2026-12-04",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "13-годишното дете, тежащо 18 кг: Хронология на случая и реакциите на институциите (ВИДЕО)",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438645-13-godishnoto-dete-tezhashto-18-kg-hronologiya-na-sluchaya-i-reaktsiite-na-institutsiite-video",
-      "date": "2026-12-04",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Армията вече е на терен в София, още квартали са без парно и топла вода",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438644-armiyata-veche-e-na-teren-v-sofiya-oshte-kvartali-sa-bez-parno-i-topla-voda",
-      "date": "2026-12-04",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "общи"
-    },
-    {
-      "title": "Само две здрави кости: Майката на държаното под ключ момиче се грижила за него, както преценила за добре",
-      "desc": "",
-      "url": "https://www.bgonair.bg/a/2-bulgaria/438643-samo-dve-zdravi-kosti-maykata-na-darzhanoto-pod-klyuch-momiche-se-grizhila-za-nego-kakto-pretsenila-za-dobre",
-      "date": "2026-12-04",
-      "source": "BG ON AIR",
-      "lang": "bg",
-      "topic": "социални"
     },
     {
       "title": "Доц. Митев: Няма опасност за България от пожара в руския ядрен обект",
@@ -466,60 +493,6 @@
       "desc": "Античното наследство на Хераклея Синтика, природните дадености на Рупите и активната политика на местната власт и музея в Петрич превръщат Югозапада в притегателен център за туризъм, винарство и капитали &ndash; с резултати, които надхвърлят 20-годишния бизнес план още на шестата година. Това комент",
       "url": "https://www.bloombergtv.bg/a/16-biznes-start/167746-kak-drevnite-rimlyani-privlichat-investitsii-v-balgariya",
       "date": "2026-12-03",
-      "source": "Bloomberg TV BG",
-      "lang": "bg",
-      "topic": "бизнес"
-    },
-    {
-      "title": "European Public Prosecutor’s Office investigates alleged fraud in Bulgaria involving funds intended to employ disadvantaged people - Informat.ro",
-      "desc": "European Public Prosecutor’s Office investigates alleged fraud in Bulgaria involving funds intended to employ disadvantaged people Informat.ro",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRWdyRU9KY0hCT3E1RXkxMUVzd1JlWGFBa2k5RFk0NHdxYUpLUnRPVURhek16bXFEMGZYajc4Rm54MFlhSnZHb19hNHFNZDU1NDVsN0dZZTYxLWJ0XzVqNFp4WjIydTBWMU1uMWRfZVhxUlRka1hEOFQwMjlzWkhSRUxRX3RGUG1VeTFmTFU0aFVhZHNnNmI4RU9uTlYwWV9keXdEclIzbDJERlJxUTFDUVJPLTlBYlFQbXhtd1FhLVdGdThQYUJnMWNTUDB6YTIwN0NqM2lOTGJfX0hISW96d0w5bzdxdklfR3plaUZIWkpWY3Rnbm9GSVNPZG00NTFwVlpN?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
-      "title": "Flutter commits £500,000 to Tech Wings grants for community tech projects - European Gaming",
-      "desc": "Flutter commits £500,000 to Tech Wings grants for community tech projects European Gaming",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmtMMFIzaVZRTjQ1d3UxSjlRM25KWkFsY1NqaGlQb25NY3BtZjdKYm1ZcXVjWWNxdmhpX0dmdHZUUklRb0FtSndWVzBZcWhDcHhRbGhpNWUwSWtJVGUzeFJUNnpOdldMQUk1MU9TRjNrSDY5NnhVYkk1TjhVeEs3Z0xDdjNvNklGR3VhMHpYb25GTXVXenRiTEIzel9kVGctT0JUYQ?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
-      "title": "Bulgaria's Budget Deficit Reaches €5 Billion - Novinite.com",
-      "desc": "Bulgaria's Budget Deficit Reaches €5 Billion Novinite.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGFWdk45NFAyMVlRMjVGMHV2UHBqOFhGd012WGdPLVJ5ejZJb1h3MG9yelc3d2cxVUl4R2VaV2R6S1VYQUZFMUJJYVk5Zk15Rkl3Yk9NU0hVX3RRSWg5MVMwUkNEYWQ1aDkyMjZIenBzNF96MzIwclp0NHRFRW0zMHRSUmtqbnVtT1JwQ3praWlTTEwyVkw0RVJRcw?oc=5",
-      "date": "2026-12-02",
-      "source": "Google News EN",
-      "lang": "en",
-      "topic": "eu"
-    },
-    {
-      "title": "Енергийната мрежа е ключова за инвестициите в центрове за данни у нас",
-      "desc": "Бързото развитие на изкуствения интелект поставя световната икономика пред двоен енергиен парадокс - технологията увеличава значително потреблението на електроенергия, но същевременно предоставя инструменти за оптимизиране на разходите и повишаване на ефективността. Европа трябва да инвестира едновр",
-      "url": "https://www.bloombergtv.bg/a/89-chista-energiya/167731-energiynata-mrezha-e-klyuchova-za-investitsiite-v-tsentrove-za-danni-u-nas",
-      "date": "2026-12-02",
-      "source": "Bloomberg TV BG",
-      "lang": "bg",
-      "topic": "eu"
-    },
-    {
-      "title": "ББТК: България привлича все по-голям интерес от британския бизнес",
-      "desc": "Британско-българската търговска камара отчита рекорден ръст на членовете си и разширява дейността си в нови градове в България и Великобритания. Двустранната търговия между двете страни е нараснала с 3% и достига 3 млрд., а присъединяването на България към еврозоната и промените в политическата сред",
-      "url": "https://www.bloombergtv.bg/a/17-v-razvitie/167717-bbtk-balgariya-privlicha-vse-po-golyam-interes-ot-britanskiya-biznes",
-      "date": "2026-12-02",
-      "source": "Bloomberg TV BG",
-      "lang": "bg",
-      "topic": "бизнес"
-    },
-    {
-      "title": "Кариера или майчинство: Защо жените все още са изправени пред този избор?",
-      "desc": "Майчинството продължава да бъде пречка пред професионалната реализация на жените в България. 74% от майките смятат, че то затруднява намирането на работа, а над 76% са получавали поне един неуместен личен въпрос по време на интервю,според проучване на JobMama. Липсата на гъвкавост, предразсъдъците н",
-      "url": "https://www.bloombergtv.bg/a/16-biznes-start/167702-kariera-ili-maychinstvo-zashto-zhenite-vse-oshte-sa-izpraveni-pred-tozi-izbor",
-      "date": "2026-12-02",
       "source": "Bloomberg TV BG",
       "lang": "bg",
       "topic": "бизнес"
